@@ -20,11 +20,8 @@ import {
 } from "lucide-react";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function Home() {
-  const mockupImage = PlaceHolderImages.find(img => img.id === "hero-mockup");
-
   return (
     <div className="flex flex-col min-h-screen">
       {/* HERO */}
@@ -316,12 +313,12 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* PLANO BÁSICO */}
             <Card className="bg-white/5 border-white/10 text-white p-10">
-              <h3 className="text-3xl font-headline mb-2">Básico</h3>
-              <p className="text-sm text-[#C0DD97]/60 mb-10">Tudo que você precisa para cercar certo.</p>
-              <div className="mb-10">
+              <h3 className="text-3xl font-headline mb-2 text-center">Básico</h3>
+              <p className="text-sm text-[#C0DD97]/60 mb-10 text-center">Tudo que você precisa para cercar certo.</p>
+              <div className="mb-10 text-center">
                 <span className="text-xs text-white/30 line-through block mb-1">De R$ 97,00 por</span>
                 <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-2">R$9,90</div>
-                <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest">Pagamento único · Acesso vitalício</span>
+                <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Pagamento único · Acesso vitalício</span>
               </div>
               <ul className="space-y-4 mb-10">
                 {["+100 projetos completos", "Acesso imediato", "Garantia de 7 dias", "Atualizações gratuitas"].map((f, i) => (
@@ -340,12 +337,12 @@ export default function Home() {
               <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#CCD62D] text-[#1a3d08] px-4 py-1 text-[10px] font-bold tracking-widest uppercase rounded-md shadow-lg">
                 ★ Mais Escolhido ★
               </div>
-              <h3 className="text-3xl font-headline mb-2">Pro</h3>
-              <p className="text-sm text-[#C0DD97]/60 mb-10">Material completo + 6 bônus exclusivos.</p>
-              <div className="mb-10">
+              <h3 className="text-3xl font-headline mb-2 text-center">Pro</h3>
+              <p className="text-sm text-[#C0DD97]/60 mb-10 text-center">Material completo + 6 bônus exclusivos.</p>
+              <div className="mb-10 text-center">
                 <span className="text-xs text-white/30 line-through block mb-1">De R$ 197,00 por</span>
                 <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-2">R$27,90</div>
-                <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest">Acesso vitalício + Bônus</span>
+                <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Acesso vitalício + Bônus</span>
               </div>
               <ul className="space-y-4 mb-10">
                 <li className="flex gap-3 text-sm text-[#C0DD97]/80 font-bold">
@@ -440,7 +437,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed">
-              Se em até 7 dias você achar que não vale o investmento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>
