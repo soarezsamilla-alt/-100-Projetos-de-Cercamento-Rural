@@ -466,13 +466,6 @@ export default function Home() {
           </p>
         </div>
       </footer>
-
-      {/* STICKY CTA MOBILE */}
-      <div className="md:hidden fixed bottom-0 left-0 right-0 bg-[#1a3d08] p-4 z-50 border-t border-white/10 shadow-2xl">
-        <Button size="lg" asChild className="w-full bg-[#CCD62D] text-[#1a3d08] font-headline text-xl h-14">
-          <a href="#pricing">Quero Meu Projeto por R$ 9,90</a>
-        </Button>
-      </div>
     </div>
   );
 }
