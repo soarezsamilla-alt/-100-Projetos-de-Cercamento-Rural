@@ -24,13 +24,6 @@ import Image from "next/image";
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
-      {/* ANNOUNCEMENT BAR */}
-      <div className="bg-[#1a3d08] py-2 px-4 text-center">
-        <p className="text-[#C0DD97] text-xs md:text-sm font-semibold tracking-wider">
-          Edição Premium 2026 &nbsp;·&nbsp; Acesso Imediato Após a Compra &nbsp;·&nbsp; 7 Dias de Garantia Total
-        </p>
-      </div>
-
       {/* HERO */}
       <section className="relative bg-[#1a3d08] py-20 md:py-32 overflow-hidden hero-pattern">
         <div className="container mx-auto px-4 relative z-10 text-center">
