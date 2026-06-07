@@ -466,7 +466,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed">
-              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investmento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>
@@ -495,19 +495,6 @@ export default function Home() {
           </Accordion>
         </div>
       </section>
-
-      {/* FOOTER */}
-      <footer className="bg-[#1a3d08] py-16 px-4 text-center border-t border-white/5">
-        <div className="container mx-auto">
-          <h3 className="text-white text-2xl font-headline mb-4">+100 Projetos de Cercamento Rural · Edição Premium 2026</h3>
-          <p className="text-[#C0DD97]/40 text-xs leading-relaxed max-w-3xl mx-auto uppercase tracking-widest">
-            Todos os direitos reservados<br/><br/>
-            Este site não é afiliado ao Facebook, Instagram, Google ou qualquer outra plataforma.<br/>
-            Os resultados apresentados dependem do esforço e aplicação prática do cliente.<br/>
-            A compra inclui apenas os materiais digitais descritos nesta página.
-          </p>
-        </div>
-      </footer>
     </div>
   );
 }
