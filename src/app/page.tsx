@@ -312,7 +312,7 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* PLANO BÁSICO */}
-            <Card className="bg-white/5 border-white/10 text-white p-10">
+            <Card className="bg-white/5 border-white/10 text-white p-10 flex flex-col items-center">
               <h3 className="text-3xl font-headline mb-2 text-center">Básico</h3>
               <p className="text-sm text-[#C0DD97]/60 mb-10 text-center">Tudo que você precisa para cercar certo.</p>
               <div className="mb-10 text-center">
@@ -320,7 +320,7 @@ export default function Home() {
                 <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-2">R$9,90</div>
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Pagamento único · Acesso vitalício</span>
               </div>
-              <ul className="space-y-4 mb-10">
+              <ul className="space-y-4 mb-10 w-full">
                 {["+100 projetos completos", "Acesso imediato", "Garantia de 7 dias", "Atualizações gratuitas"].map((f, i) => (
                   <li key={i} className="flex gap-3 text-sm text-[#C0DD97]/80 italic">
                     <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> {f}
@@ -333,7 +333,7 @@ export default function Home() {
             </Card>
 
             {/* PLANO PRO */}
-            <Card className="bg-[#639922]/15 border-[#CCD62D] text-white p-10 relative">
+            <Card className="bg-[#639922]/15 border-[#CCD62D] text-white p-10 relative flex flex-col items-center">
               <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#CCD62D] text-[#1a3d08] px-4 py-1 text-[10px] font-bold tracking-widest uppercase rounded-md shadow-lg">
                 ★ Mais Escolhido ★
               </div>
@@ -344,7 +344,20 @@ export default function Home() {
                 <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-2">R$27,90</div>
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Acesso vitalício + Bônus</span>
               </div>
-              <ul className="space-y-4 mb-10">
+              
+              {/* CARD MOCKUP IMAGE */}
+              <div className="mb-8 w-full">
+                <Image 
+                  src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
+                  alt="Mockup premium Pro"
+                  width={600}
+                  height={360}
+                  className="rounded-lg shadow-xl border border-white/10 w-full h-auto"
+                  data-ai-hint="product mockup"
+                />
+              </div>
+
+              <ul className="space-y-4 mb-10 w-full">
                 <li className="flex gap-3 text-sm text-[#C0DD97]/80 font-bold">
                   <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> Tudo do Plano Básico
                 </li>
@@ -452,7 +465,7 @@ export default function Home() {
           </div>
           <Accordion type="single" collapsible className="max-w-3xl mx-auto">
             {[
-              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos com acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
+              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos with acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
               { q: "Preciso ter experiência para usar os projetos?", a: "Não. Os projetos foram desenhados para qualquer produtor executar, independente de experiência técnica. Se você consegue ler uma planta com medidas, você consegue cercar sua terra." },
               { q: "Os projetos servem para qualquer região do Brasil?", a: "Sim. Temos projetos adaptados para Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa, considerando as variações de solo e material regional." },
               { q: "Em que formato o material é entregue?", a: "O material é entregue em PDF de alta resolução, pronto para visualizar no celular, tablet ou computador, além de ser otimizado para impressão." },
