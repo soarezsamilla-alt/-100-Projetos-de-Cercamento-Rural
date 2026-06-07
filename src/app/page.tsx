@@ -43,19 +43,17 @@ export default function Home() {
           </p>
 
           {/* MOCKUP IMAGE */}
-          {mockupImage && (
-            <div className="mb-12 animate-fade-up [animation-delay:150ms] max-w-4xl mx-auto">
-              <Image 
-                src={mockupImage.imageUrl} 
-                alt={mockupImage.description}
-                width={1000}
-                height={600}
-                className="rounded-xl shadow-2xl border border-white/10"
-                priority
-                data-ai-hint={mockupImage.imageHint}
-              />
-            </div>
-          )}
+          <div className="mb-12 animate-fade-up [animation-delay:150ms] max-w-4xl mx-auto">
+            <Image 
+              src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
+              alt="Mockup premium dos projetos de cercamento rural"
+              width={1000}
+              height={600}
+              className="rounded-xl shadow-2xl border border-white/10"
+              priority
+              data-ai-hint="product mockup"
+            />
+          </div>
 
           <div className="flex flex-col items-center gap-4 animate-fade-up [animation-delay:200ms]">
             <Button size="lg" asChild className="bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-2xl h-16 px-12 rounded-lg shadow-xl shadow-black/20">
@@ -358,6 +356,11 @@ export default function Home() {
                     <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> <span className="text-[#CCD62D] font-bold">BÔNUS:</span> {f}
                   </li>
                 ))}
+                {["Atualizações gratuitas semanal", "Acesso prioritário a novos projetos", "Suporte prioritário via WhatsApp"].map((f, i) => (
+                  <li key={`extra-${i}`} className="flex gap-3 text-sm text-[#C0DD97]/80 font-medium">
+                    <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> {f}
+                  </li>
+                ))}
               </ul>
               <Button className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-xl h-14 shadow-lg">
                 Quero o Plano Pro
@@ -437,7 +440,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed">
-              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investmento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>
