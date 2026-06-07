@@ -46,7 +46,7 @@ export default function Home() {
               alt="Mockup premium dos projetos de cercamento rural"
               width={1000}
               height={600}
-              className="rounded-xl shadow-2xl border border-white/10"
+              className="w-full h-auto"
               priority
               data-ai-hint="product mockup"
             />
@@ -57,7 +57,7 @@ export default function Home() {
               <a href="#pricing">Quero Meu Projeto por R$ 9,90</a>
             </Button>
             <p className="text-[#C0DD97]/60 text-sm flex items-center gap-2">
-              <Star className="h-4 w-4 fill-[#CCD62D] text-[#CCD62D]" /> Acesso imediato · 7 dias de garantia
+              < Star className="h-4 w-4 fill-[#CCD62D] text-[#CCD62D]" /> Acesso imediato · 7 dias de garantia
             </p>
           </div>
         </div>
@@ -140,7 +140,7 @@ export default function Home() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="hidden md:flex -left-12 h-12 w-12" />
+            < CarouselPrevious className="hidden md:flex -left-12 h-12 w-12" />
             <CarouselNext className="hidden md:flex -right-12 h-12 w-12" />
           </Carousel>
           
@@ -450,7 +450,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed">
-              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investmento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>
