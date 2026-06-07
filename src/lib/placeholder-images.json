@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Fazenda verde com cercas de madeira ao pôr do sol",
+      "imageUrl": "https://picsum.photos/seed/agro-farm/1200/800",
+      "imageHint": "rural farm fence"
+    },
+    {
+      "id": "project-sample-1",
+      "description": "Planta técnica de cercamento para gado",
+      "imageUrl": "https://picsum.photos/seed/plan1/600/400",
+      "imageHint": "technical drawing architecture"
+    },
+    {
+      "id": "creator-avatar",
+      "description": "Ricardo Almeida, Engenheiro Agrônomo",
+      "imageUrl": "https://picsum.photos/seed/ricardo/200/200",
+      "imageHint": "man farmer architect"
+    }
+  ]
 }
