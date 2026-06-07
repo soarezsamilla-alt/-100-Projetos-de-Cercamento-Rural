@@ -320,6 +320,19 @@ export default function Home() {
                 <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-2">R$9,90</div>
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Pagamento único · Acesso vitalício</span>
               </div>
+              
+              {/* CARD MOCKUP IMAGE - BASIC */}
+              <div className="mb-8 w-full">
+                <Image 
+                  src="https://www.image2url.com/r2/default/images/1780799719356-ddf824f5-6a51-4069-99c8-65cc23367889.png" 
+                  alt="Mockup premium Básico"
+                  width={600}
+                  height={360}
+                  className="w-full h-auto"
+                  data-ai-hint="product mockup"
+                />
+              </div>
+
               <ul className="space-y-4 mb-10 w-full">
                 {["+100 projetos completos", "Acesso imediato", "Garantia de 7 dias", "Atualizações gratuitas"].map((f, i) => (
                   <li key={i} className="flex gap-3 text-sm text-[#C0DD97]/80 italic">

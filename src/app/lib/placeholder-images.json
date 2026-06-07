@@ -13,6 +13,12 @@
       "imageHint": "product mockup"
     },
     {
+      "id": "basic-mockup",
+      "description": "Mockup dos projetos de cercamento - Plano Básico",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1780799719356-ddf824f5-6a51-4069-99c8-65cc23367889.png",
+      "imageHint": "product mockup"
+    },
+    {
       "id": "project-sample-1",
       "description": "Planta técnica de cercamento para gado",
       "imageUrl": "https://picsum.photos/seed/plan1/600/400",
