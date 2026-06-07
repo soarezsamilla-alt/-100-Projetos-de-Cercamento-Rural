@@ -19,8 +19,12 @@ import {
   Mountain
 } from "lucide-react";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
+import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function Home() {
+  const mockupImage = PlaceHolderImages.find(img => img.id === "hero-mockup");
+
   return (
     <div className="flex flex-col min-h-screen">
       {/* TOPBAR */}
@@ -44,6 +48,22 @@ export default function Home() {
           <p className="text-[#C0DD97]/80 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed font-normal animate-fade-up [animation-delay:100ms]">
             A maior biblioteca de projetos de cercamento do Brasil — com +100 plantas profissionais com medidas reais, tipos de arame, postes, porteiras e divisão estratégica.
           </p>
+
+          {/* MOCKUP IMAGE */}
+          {mockupImage && (
+            <div className="mb-12 animate-fade-up [animation-delay:150ms] max-w-4xl mx-auto">
+              <Image 
+                src={mockupImage.imageUrl} 
+                alt={mockupImage.description}
+                width={1000}
+                height={600}
+                className="rounded-xl shadow-2xl border border-white/10"
+                priority
+                data-ai-hint={mockupImage.imageHint}
+              />
+            </div>
+          )}
+
           <div className="flex flex-col items-center gap-4 animate-fade-up [animation-delay:200ms]">
             <Button size="lg" asChild className="bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-2xl h-16 px-12 rounded-lg shadow-xl shadow-black/20">
               <a href="#pricing">Quero Meu Projeto por R$ 9,90</a>
@@ -273,7 +293,7 @@ export default function Home() {
               { num: "01", title: "Tabela de Materiais", desc: "Lista exata de arame, postes e grampos para cada projeto.", price: "R$ 37,90" },
               { num: "02", title: "Planilha de Custo", desc: "Calculadora editável que estima o custo total do cercamento.", price: "R$ 37,90" },
               { num: "03", title: "Guia Cerca Elétrica", desc: "Como dimensionar eletrificador e aterramento.", price: "R$ 37,90" },
-              { num: "04", title: "Manual de Manutenção", desc: "Como aumentar a vida útil da sua cerca por anos.", price: "R$ 37,90" },
+              { num: "04", title: "Manual de Manutenção", desc: "Como aumentar a vida útil da sua cerca por years.", price: "R$ 37,90" },
               { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90" },
               { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90" }
             ].map((b, idx) => (
