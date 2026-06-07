@@ -5,7 +5,6 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { 
   Check, 
   X, 
-  ArrowRight, 
   Zap, 
   Beef, 
   TrendingDown, 
@@ -14,13 +13,11 @@ import {
   ShieldCheck, 
   Download, 
   MessageSquare, 
-  Clock,
   Star,
   Users,
   LayoutGrid,
   Mountain
 } from "lucide-react";
-import { AIRecommender } from "@/components/AIRecommender";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 
 export default function Home() {
@@ -144,13 +141,6 @@ export default function Home() {
               <strong>Observação importante:</strong> Todos os +100 projetos seguem este padrão editorial premium com medidas em metros e especificação completa de material.
             </p>
           </div>
-        </div>
-      </section>
-
-      {/* AI RECOMMENDER SECTION */}
-      <section className="py-24 bg-background">
-        <div className="container mx-auto px-4">
-          <AIRecommender />
         </div>
       </section>
 
