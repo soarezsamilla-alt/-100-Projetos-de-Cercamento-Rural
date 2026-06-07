@@ -24,6 +24,13 @@ import Image from "next/image";
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
+      {/* ANNOUNCEMENT BAR */}
+      <div className="bg-[#1a3d08] py-2 px-4 text-center">
+        <p className="text-[#C0DD97] text-xs md:text-sm font-semibold tracking-wider">
+          Edição Premium 2026 &nbsp;·&nbsp; Acesso Imediato Após a Compra &nbsp;·&nbsp; 7 Dias de Garantia Total
+        </p>
+      </div>
+
       {/* HERO */}
       <section className="relative bg-[#1a3d08] py-20 md:py-32 overflow-hidden hero-pattern">
         <div className="container mx-auto px-4 relative z-10 text-center">
@@ -39,7 +46,7 @@ export default function Home() {
             A maior biblioteca de projetos de cercamento do Brasil — com +100 plantas profissionais com medidas reais, tipos de arame, postes, porteiras e divisão estratégica.
           </p>
 
-          {/* MOCKUP IMAGE */}
+          {/* MOCKUP IMAGE - NO BACKGROUND WRAPPER */}
           <div className="mb-12 animate-fade-up [animation-delay:150ms] max-w-4xl mx-auto">
             <Image 
               src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
@@ -463,7 +470,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed">
-              Se em até 7 dias você achar que não vale o investmento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>
