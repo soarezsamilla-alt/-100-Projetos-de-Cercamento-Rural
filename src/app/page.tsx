@@ -345,14 +345,14 @@ export default function Home() {
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Acesso vitalício + Bônus</span>
               </div>
               
-              {/* CARD MOCKUP IMAGE */}
+              {/* CARD MOCKUP IMAGE - NO WRAPPER BACKGROUND */}
               <div className="mb-8 w-full">
                 <Image 
                   src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
                   alt="Mockup premium Pro"
                   width={600}
                   height={360}
-                  className="rounded-lg shadow-xl border border-white/10 w-full h-auto"
+                  className="w-full h-auto"
                   data-ai-hint="product mockup"
                 />
               </div>
@@ -465,7 +465,7 @@ export default function Home() {
           </div>
           <Accordion type="single" collapsible className="max-w-3xl mx-auto">
             {[
-              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos with acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
+              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos com acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
               { q: "Preciso ter experiência para usar os projetos?", a: "Não. Os projetos foram desenhados para qualquer produtor executar, independente de experiência técnica. Se você consegue ler uma planta com medidas, você consegue cercar sua terra." },
               { q: "Os projetos servem para qualquer região do Brasil?", a: "Sim. Temos projetos adaptados para Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa, considerando as variações de solo e material regional." },
               { q: "Em que formato o material é entregue?", a: "O material é entregue em PDF de alta resolução, pronto para visualizar no celular, tablet ou computador, além de ser otimizado para impressão." },
