@@ -416,7 +416,7 @@ export default function Home() {
       </section>
 
       {/* INSTAGRAM SECTION */}
-      <section className="py-24 bg-[#0a1405] text-white overflow-hidden">
+      <section className="pt-24 pb-6 bg-[#0a1405] text-white overflow-hidden">
         <div className="container mx-auto px-4 text-center">
           <Badge className="bg-[#CCD62D]/10 text-[#CCD62D] border-[#CCD62D]/20 mb-6 px-3 py-0.5 text-[10px] font-bold tracking-[0.2em] uppercase rounded-full">
             📱 Acompanhe de perto
@@ -429,7 +429,6 @@ export default function Home() {
           </p>
 
           <div className="max-w-lg mx-auto relative group">
-            {/* Gradient Border Overlay */}
             <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] rounded-3xl opacity-75 blur-sm group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
             
             <Card className="relative bg-[#151814] border-none rounded-3xl overflow-hidden text-white p-8">
@@ -480,17 +479,16 @@ export default function Home() {
             </Card>
           </div>
 
-          <div className="mt-20 text-[10px] md:text-xs font-bold tracking-[0.3em] text-[#CCD62D]/40 uppercase">
+          <div className="mt-12 text-[10px] md:text-xs font-bold tracking-[0.3em] text-[#CCD62D]/40 uppercase">
             CONTEÚDO NOVO TODA SEMANA - DICAS REAIS DE PLANEJAMENTO RURAL - SEM ENROLAÇÃO
           </div>
         </div>
       </section>
 
       {/* DELIVERY SECTION */}
-      <section className="py-24 bg-[#0a1405]">
+      <section className="pt-6 pb-24 bg-[#0a1405]">
         <div className="container mx-auto px-4">
           <div className="max-w-lg mx-auto bg-black/40 border border-[#CCD62D]/30 rounded-3xl p-8 relative overflow-hidden">
-             {/* Background Download Icon Watermark */}
              <Download className="absolute top-1/2 -right-10 -translate-y-1/2 h-48 w-48 text-[#CCD62D]/5 -rotate-12 pointer-events-none" />
 
              <div className="relative z-10">
