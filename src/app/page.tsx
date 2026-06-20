@@ -187,7 +187,7 @@ export default function Home() {
                 <h3 className="text-2xl text-[#27500A] mb-6 font-headline">Propriedade que Funciona</h3>
                 <ul className="space-y-4">
                   {[
-                    "Cada área delimitada com medida clara",
+                    "Cada área delimitada with medida clara",
                     "Material calculado — sem desperdício",
                     "Piquetes no tamanho certo para rotação",
                     "Porteiras posicionadas para manejo",
@@ -276,7 +276,7 @@ export default function Home() {
             <span className="text-xs font-bold tracking-[0.2em] text-[#3B6D11] uppercase block mb-4">Você produtor merece ainda mais</span>
             <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">Quem Garante o Plano Pro Leva Estes Bônus Estratégicos</h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
             {[
               { num: "01", title: "Tabela de Materiais", desc: "Lista exata de arame, postes e grampos para cada projeto.", price: "R$ 37,90" },
               { num: "02", title: "Planilha de Custo", desc: "Calculadora editável que estima o custo total do cercamento.", price: "R$ 37,90" },
@@ -285,14 +285,14 @@ export default function Home() {
               { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90" },
               { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90" }
             ].map((b, idx) => (
-              <Card key={idx} className="bg-white border-[#D3D1C7] p-8 relative overflow-hidden group">
+              <Card key={idx} className="bg-white border-[#D3D1C7] p-6 relative overflow-hidden group">
                 <div className="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
-                  <div className="text-8xl font-headline">{b.num}</div>
+                  <div className="text-7xl font-headline">{b.num}</div>
                 </div>
-                <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[10px] tracking-widest uppercase mb-4">Bônus {b.num}</Badge>
+                <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[10px] tracking-widest uppercase mb-3">Bônus {b.num}</Badge>
                 
                 {idx === 0 && (
-                  <div className="mb-6 -mt-2">
+                  <div className="mb-4 -mt-1">
                     <Image 
                       src="https://www.image2url.com/r2/default/images/1781988345139-ee7aff17-23ca-4923-bc05-4f26369ba184.png"
                       alt="Mão segurando Tabela de Materiais"
@@ -305,7 +305,7 @@ export default function Home() {
                 )}
 
                 {idx === 1 && (
-                  <div className="mb-6 -mt-2">
+                  <div className="mb-4 -mt-1">
                     <Image 
                       src="https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png"
                       alt="Mão segurando Planilha de Custo"
@@ -318,7 +318,7 @@ export default function Home() {
                 )}
 
                 {idx === 2 && (
-                  <div className="mb-6 -mt-2">
+                  <div className="mb-4 -mt-1">
                     <Image 
                       src="https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png"
                       alt="Mão segurando Guia Cerca Elétrica"
@@ -331,7 +331,7 @@ export default function Home() {
                 )}
 
                 {idx === 3 && (
-                  <div className="mb-6 -mt-2">
+                  <div className="mb-4 -mt-1">
                     <Image 
                       src="https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png"
                       alt="Mão segurando Manual de Manutenção"
@@ -344,7 +344,7 @@ export default function Home() {
                 )}
 
                 {idx === 4 && (
-                  <div className="mb-6 -mt-2">
+                  <div className="mb-4 -mt-1">
                     <Image 
                       src="https://www.image2url.com/r2/default/images/1781988843477-dd6afb0b-f1b4-4349-b9d3-4de62682aadc.png"
                       alt="Mão segurando Guia de Piquetes"
@@ -357,7 +357,7 @@ export default function Home() {
                 )}
 
                 {idx === 5 && (
-                  <div className="mb-6 -mt-2">
+                  <div className="mb-4 -mt-1">
                     <Image 
                       src="https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png"
                       alt="Mão segurando Checklist de Execução"
@@ -370,7 +370,7 @@ export default function Home() {
                 )}
 
                 <h3 className="text-lg font-bold mb-2">{b.title}</h3>
-                <p className="text-sm text-[#444441] leading-relaxed mb-6">{b.desc}</p>
+                <p className="text-sm text-[#444441] leading-relaxed mb-4">{b.desc}</p>
                 <div className="text-xs font-semibold">
                   <span className="text-[#444441]/50 line-through mr-2">{b.price}</span>
                   <span className="text-[#3B6D11] uppercase tracking-wider">Grátis</span>
