@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -304,6 +305,19 @@ export default function Home() {
                   </div>
                 )}
 
+                {idx === 1 && (
+                  <div className="mb-6 -mt-2">
+                    <Image 
+                      src="https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png"
+                      alt="Mão segurando Planilha de Custo"
+                      width={400}
+                      height={300}
+                      className="w-full h-auto"
+                      data-ai-hint="hand holding"
+                    />
+                  </div>
+                )}
+
                 <h3 className="text-lg font-bold mb-2">{b.title}</h3>
                 <p className="text-sm text-[#444441] leading-relaxed mb-6">{b.desc}</p>
                 <div className="text-xs font-semibold">
@@ -423,7 +437,7 @@ export default function Home() {
               <h2 className="text-3xl text-[#27500A] mb-2">Ricardo Almeida</h2>
               <div className="text-[#3B6D11] font-bold text-sm mb-6 uppercase tracking-wider">Engenheiro Agrônomo · Especialista em Planejamento</div>
               <p className="text-[#444441] leading-relaxed mb-8">
-                Engenheiro agrônomo with more than 15 years of experience in rural planning in Brazil. Already visited more than 3,000 sites and chácaras and personally served more than 12,000 Brazilian rural producers — from north to south of the country.
+                Engenheiro agrônomo com mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
               </p>
               <div className="flex flex-wrap gap-8">
                 <div>
@@ -480,7 +494,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed">
-              Se em até 7 dias você achar que não vale o investmento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>
@@ -499,7 +513,7 @@ export default function Home() {
               { q: "Preciso ter experiência para usar os projetos?", a: "Não. Os projetos foram desenhados para qualquer produtor executar, independente de experiência técnica. Se você consegue ler uma planta com medidas, você consegue cercar sua terra." },
               { q: "Os projetos servem para qualquer região do Brasil?", a: "Sim. Temos projetos adaptados para Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa, considerando as variações de solo e material regional." },
               { q: "Em que formato o material é entregue?", a: "O material é entregue em PDF de alta resolução, pronto para visualizar no celular, tablet ou computador, além de ser otimizado para impressão." },
-              { q: "Já tenho o Pack de Sítios Produtivos. Vale comprar esse?", a: "Com certeza — os dois se complementam. O Pack de Sítios diz ONDE cada zona fica. Os Projetos de Cercamento dizer COMO delimitar cada uma dessas zonas." }
+              { q: "Já tenho o Pack de Sítios Produtivos. Vale comprar esse?", a: "Com certeza — os dois se complementam. O Pack de Sítios diz ONDE cada zona fica. Os Projetos de Cercamento dizem COMO delimitar cada uma dessas zonas." }
             ].map((faq, i) => (
               <AccordionItem key={i} value={`item-${i}`} className="bg-white border mb-2 rounded-lg px-6">
                 <AccordionTrigger className="text-left font-bold py-6 hover:no-underline">{faq.q}</AccordionTrigger>
