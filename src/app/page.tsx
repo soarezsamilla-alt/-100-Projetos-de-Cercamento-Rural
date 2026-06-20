@@ -109,29 +109,30 @@ export default function Home() {
         <div className="container mx-auto px-4 text-center mb-12">
           <span className="text-xs font-bold tracking-[0.2em] text-[#3B6D11] uppercase block mb-4">Um pouco do material que você vai receber</span>
           <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">Veja Exemplos Reais das Páginas do Projeto</h2>
-          <p className="text-[#444441] text-lg max-w-2xl mx-auto mb-12">Padrão editorial profissional — medidas visíveis, zonas identificadas e especificação de material.</p>
+          <p className="text-[#444441] text-lg max-w-2xl mx-auto mb-16">Padrão editorial profissional — medidas visíveis, zonas identificadas e especificação de material.</p>
 
-          <Carousel className="max-w-4xl mx-auto">
+          <Carousel className="max-w-6xl mx-auto px-4 md:px-12 relative group">
             <CarouselContent>
               {sampleImages.map((src, idx) => (
                 <CarouselItem key={idx}>
-                  <div className="relative w-full aspect-[4/3] md:aspect-[3/2] flex items-center justify-center">
+                  <div className="relative w-full h-[350px] md:h-[750px] flex items-center justify-center">
                     <Image 
                       src={src} 
                       alt={`Amostra do projeto de cercamento ${idx + 1}`}
                       fill
                       className="object-contain"
+                      priority={idx === 0}
                       data-ai-hint="technical plan"
                     />
                   </div>
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="hidden md:flex -left-12 h-12 w-12" />
-            <CarouselNext className="hidden md:flex -right-12 h-12 w-12" />
+            <CarouselPrevious className="flex -left-4 md:-left-12 h-14 w-14 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
+            <CarouselNext className="flex -right-4 md:-right-12 h-14 w-14 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
           </Carousel>
           
-          <div className="mt-12 p-6 bg-[#EAF3DE] border border-[#C0DD97] rounded-xl max-w-2xl mx-auto">
+          <div className="mt-16 p-6 bg-[#EAF3DE] border border-[#C0DD97] rounded-xl max-w-2xl mx-auto">
             <p className="text-[#27500A] text-sm">
               <strong>Observação importante:</strong> Todos os +100 projetos seguem este padrão editorial premium com medidas em metros e especificação completa de material.
             </p>
@@ -269,7 +270,7 @@ export default function Home() {
               { num: "02", title: "Planilha de Custo", desc: "Calculadora editável que estima o custo total do cercamento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png" },
               { num: "03", title: "Guia Cerca Elétrica", desc: "Como dimensionar eletrificador e aterramento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png" },
               { num: "04", title: "Manual de Manutenção", desc: "Como aumentar a vida útil da sua cerca por years.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png" },
-              { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988843477-source-url-unknown.png" }, // Image will be replaced by user later or kept as is
+              { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988843477-source-url-unknown.png" },
               { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png" }
             ].map((b, idx) => (
               <Card 
