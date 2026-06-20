@@ -474,7 +474,7 @@ export default function Home() {
                 ))}
               </div>
 
-              <Button className="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:opacity-90 font-bold py-6 rounded-xl h-auto">
+              <Button className="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:opacity-90 font-bold py-6 rounded-xl h-auto animate-pulse-button">
                  <Instagram className="mr-2 h-5 w-5" /> VER @RURALPLANNER.OFICIAL NO INSTAGRAM
               </Button>
               <p className="mt-4 text-[10px] text-white/30 italic">Ficou com dúvida? Fala com a gente direto no perfil!</p>
