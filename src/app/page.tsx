@@ -51,7 +51,7 @@ export default function Home() {
           <Badge className="bg-primary/20 text-[#C0DD97] border-[#639922]/50 mb-6 px-3 py-0.5 text-xs font-bold tracking-[0.2em] uppercase rounded-full">
             Edição Premium 2026
           </Badge>
-          <h1 className="text-white text-4xl md:text-7xl mb-6 max-w-5xl mx-auto animate-fade-up leading-tight">
+          <h1 className="text-white text-[38px] md:text-[38px] mb-6 max-w-5xl mx-auto animate-fade-up leading-tight">
             +100 Projetos de<br />
             <span className="text-[#CCD62D]">Cercamento Rural</span><br />
             que transforma sua terra solta em propriedade produtiva
@@ -429,13 +429,13 @@ export default function Home() {
             Dicas de planejamento rural, projetos reais e conteúdo exclusivo toda semana. Ficou com dúvida? É só chamar por lá.
           </p>
 
-          <div className="max-w-2xl mx-auto relative group">
+          <div className="max-w-lg mx-auto relative group">
             {/* Gradient Border Overlay */}
             <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] rounded-3xl opacity-75 blur-sm group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
             
-            <Card className="relative bg-[#151814] border-none rounded-3xl overflow-hidden text-white p-8">
-              <div className="flex flex-col items-center mb-8">
-                <div className="w-24 h-24 rounded-full p-1 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] mb-4">
+            <Card className="relative bg-[#151814] border-none rounded-3xl overflow-hidden text-white p-6">
+              <div className="flex flex-col items-center mb-6">
+                <div className="w-20 h-20 rounded-full p-1 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] mb-4">
                   <div className="w-full h-full rounded-full bg-[#151814] flex items-center justify-center overflow-hidden border-2 border-[#151814]">
                     <div className="text-[#CCD62D] font-headline text-3xl">RP</div>
                   </div>
@@ -443,41 +443,41 @@ export default function Home() {
                 <h3 className="text-xl font-bold">Rural Planner</h3>
                 <p className="text-[#CCD62D] text-sm font-medium">@ruralplanner.oficial</p>
                 
-                <div className="mt-4 flex flex-col items-center gap-1 text-xs text-white/70">
+                <div className="mt-3 flex flex-col items-center gap-1 text-[11px] text-white/70">
                   <p>🚜 Planejamento rural do jeito certo</p>
                   <p>📐 +100 projetos profissionais de sítios</p>
                 </div>
               </div>
 
-              <div className="grid grid-cols-3 gap-1 mb-8 border-t border-b border-white/10 py-4">
+              <div className="grid grid-cols-3 gap-1 mb-6 border-t border-b border-white/10 py-4">
                 <div className="text-center">
-                  <div className="text-lg font-bold text-[#CCD62D]">+100</div>
-                  <div className="text-[10px] uppercase tracking-widest text-white/40">Projetos</div>
+                  <div className="text-base font-bold text-[#CCD62D]">+100</div>
+                  <div className="text-[9px] uppercase tracking-widest text-white/40">Projetos</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-lg font-bold text-[#CCD62D]">12 mil</div>
-                  <div className="text-[10px] uppercase tracking-widest text-white/40">Produtores</div>
+                  <div className="text-base font-bold text-[#CCD62D]">12 mil</div>
+                  <div className="text-[9px] uppercase tracking-widest text-white/40">Produtores</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-lg font-bold text-[#CCD62D]">15+</div>
-                  <div className="text-[10px] uppercase tracking-widest text-white/40">Anos Exp.</div>
+                  <div className="text-base font-bold text-[#CCD62D]">15+</div>
+                  <div className="text-[9px] uppercase tracking-widest text-white/40">Anos Exp.</div>
                 </div>
               </div>
 
-              <div className="grid grid-cols-3 gap-2 mb-8">
+              <div className="grid grid-cols-3 gap-2 mb-6">
                 {[1, 2, 3].map((i) => (
                   <div key={i} className="aspect-square bg-white/5 rounded-lg flex items-center justify-center overflow-hidden">
-                     {i === 1 && <Sprout className="h-6 w-6 text-[#CCD62D]/40" />}
-                     {i === 2 && <DraftingCompass className="h-6 w-6 text-[#CCD62D]/40" />}
-                     {i === 3 && <Beef className="h-6 w-6 text-[#CCD62D]/40" />}
+                     {i === 1 && <Sprout className="h-5 w-5 text-[#CCD62D]/40" />}
+                     {i === 2 && <DraftingCompass className="h-5 w-5 text-[#CCD62D]/40" />}
+                     {i === 3 && <Beef className="h-5 w-5 text-[#CCD62D]/40" />}
                   </div>
                 ))}
               </div>
 
-              <Button className="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:opacity-90 font-bold py-6 rounded-xl h-auto animate-pulse-button">
-                 <Instagram className="mr-2 h-5 w-5" /> VER @RURALPLANNER.OFICIAL NO INSTAGRAM
+              <Button className="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:opacity-90 font-bold py-5 rounded-xl h-auto animate-pulse-button text-sm">
+                 <Instagram className="mr-2 h-4 w-4" /> VER @RURALPLANNER.OFICIAL NO INSTAGRAM
               </Button>
-              <p className="mt-4 text-[10px] text-white/30 italic">Ficou com dúvida? Fala com a gente direto no perfil!</p>
+              <p className="mt-4 text-[9px] text-white/30 italic">Ficou com dúvida? Fala com a gente direto no perfil!</p>
             </Card>
           </div>
 
