@@ -1,3 +1,6 @@
+
+"use client";
+
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -19,6 +22,7 @@ import {
   Mountain
 } from "lucide-react";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
 import Image from "next/image";
 
 export default function Home() {
@@ -111,7 +115,11 @@ export default function Home() {
           <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">Veja Exemplos Reais das Páginas do Projeto</h2>
           <p className="text-[#444441] text-lg max-w-2xl mx-auto mb-16">Padrão editorial profissional — medidas visíveis, zonas identificadas e especificação de material.</p>
 
-          <Carousel className="max-w-[1600px] mx-auto px-4 md:px-12 relative group">
+          <Carousel 
+            plugins={[Autoplay({ delay: 3000, stopOnInteraction: false })]}
+            opts={{ loop: true }}
+            className="max-w-[1600px] mx-auto px-4 md:px-12 relative group"
+          >
             <CarouselContent>
               {sampleImages.map((src, idx) => (
                 <CarouselItem key={idx}>
