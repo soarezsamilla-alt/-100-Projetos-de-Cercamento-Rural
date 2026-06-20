@@ -331,6 +331,19 @@ export default function Home() {
                   </div>
                 )}
 
+                {idx === 3 && (
+                  <div className="mb-6 -mt-2">
+                    <Image 
+                      src="https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png"
+                      alt="Mão segurando Manual de Manutenção"
+                      width={400}
+                      height={300}
+                      className="w-full h-auto"
+                      data-ai-hint="hand holding"
+                    />
+                  </div>
+                )}
+
                 <h3 className="text-lg font-bold mb-2">{b.title}</h3>
                 <p className="text-sm text-[#444441] leading-relaxed mb-6">{b.desc}</p>
                 <div className="text-xs font-semibold">

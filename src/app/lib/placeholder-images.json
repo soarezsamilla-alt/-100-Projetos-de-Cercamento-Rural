@@ -48,6 +48,12 @@
       "description": "Mão segurando guia de cerca elétrica",
       "imageUrl": "https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png",
       "imageHint": "hand holding"
+    },
+    {
+      "id": "bonus-04-hand",
+      "description": "Mão segurando manual de manutenção",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png",
+      "imageHint": "hand holding"
     }
   ]
 }
