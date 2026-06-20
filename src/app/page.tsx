@@ -47,7 +47,7 @@ export default function Home() {
           <Badge className="bg-primary/20 text-[#C0DD97] border-[#639922]/50 mb-6 px-3 py-0.5 text-xs font-bold tracking-[0.2em] uppercase rounded-full">
             Edição Premium 2026
           </Badge>
-          <h1 className="text-white text-4xl md:text-7xl mb-6 max-w-5xl mx-auto animate-fade-up">
+          <h1 className="text-white text-5xl md:text-8xl mb-6 max-w-5xl mx-auto animate-fade-up">
             +100 Projetos de<br />
             <span className="text-[#CCD62D]">Cercamento Rural</span><br />
             que transforma sua terra solta em propriedade produtiva
