@@ -416,39 +416,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CREATOR */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto bg-[#EAF3DE] border border-[#C0DD97] rounded-3xl p-10 md:p-16 flex flex-col md:flex-row gap-12 items-center">
-            <div className="w-32 h-32 md:w-48 md:h-48 rounded-full bg-[#1a3d08] flex items-center justify-center text-white text-5xl font-headline shrink-0 border-4 border-white shadow-xl">
-              RA
-            </div>
-            <div>
-              <span className="text-xs font-bold tracking-[0.2em] text-[#3B6D11] uppercase block mb-2">Quem está por trás do projeto</span>
-              <h2 className="text-3xl text-[#27500A] mb-2">Ricardo Almeida</h2>
-              <div className="text-[#3B6D11] font-bold text-sm mb-6 uppercase tracking-wider">Engenheiro Agrônomo · Especialista em Planejamento</div>
-              <p className="text-[#444441] leading-relaxed mb-8">
-                Engenheiro agrônomo com mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
-              </p>
-              <div className="flex flex-wrap gap-8">
-                <div>
-                  <div className="text-3xl text-[#27500A] font-headline leading-none">15+</div>
-                  <div className="text-[10px] text-[#3B6D11] font-bold uppercase tracking-widest mt-1">Anos Exp.</div>
-                </div>
-                <div>
-                  <div className="text-3xl text-[#27500A] font-headline leading-none">3.000+</div>
-                  <div className="text-[10px] text-[#3B6D11] font-bold uppercase tracking-widest mt-1">Visitas</div>
-                </div>
-                <div>
-                  <div className="text-3xl text-[#27500A] font-headline leading-none">12 mil</div>
-                  <div className="text-[10px] text-[#3B6D11] font-bold uppercase tracking-widest mt-1">Produtores</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* INSTAGRAM SECTION */}
       <section className="py-24 bg-[#0a1405] text-white overflow-hidden">
         <div className="container mx-auto px-4 text-center">
