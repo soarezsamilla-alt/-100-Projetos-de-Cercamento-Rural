@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -284,7 +285,7 @@ export default function Home() {
             ].map((b, idx) => (
               <Card 
                 key={idx} 
-                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.2),rgba(204,214,45,0.2))_border-box] p-8 relative overflow-hidden group min-h-[380px] flex flex-col justify-between shadow-sm hover:border-primary/30 transition-all duration-300 md:rounded-2xl"
+                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.2),rgba(204,214,45,0.2))_border-box] p-8 relative overflow-hidden group min-h-[400px] flex flex-col justify-between shadow-sm hover:border-primary/30 transition-all duration-300 md:rounded-2xl"
               >
                 <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
                   <div className="text-5xl font-headline">{b.num}</div>
@@ -293,13 +294,13 @@ export default function Home() {
                 <div>
                   <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[10px] tracking-widest uppercase mb-4">Bônus {b.num}</Badge>
                   
-                  <div className="mb-6">
+                  <div className="mb-6 animate-float">
                     <Image 
                       src={b.image}
                       alt={`Mão segurando ${b.title}`}
                       width={300}
                       height={220}
-                      className="w-full h-auto max-w-[180px] mx-auto transition-transform group-hover:scale-105 duration-500"
+                      className="w-full h-auto max-w-[200px] mx-auto transition-transform group-hover:scale-105 duration-500"
                       data-ai-hint="hand holding"
                     />
                   </div>
@@ -337,7 +338,7 @@ export default function Home() {
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Pagamento único · Acesso vitalício</span>
               </div>
               
-              <div className="mb-8 w-full">
+              <div className="mb-8 w-full animate-float">
                 <Image 
                   src="https://www.image2url.com/r2/default/images/1780799719356-ddf824f5-6a51-4069-99c8-65cc23367889.png" 
                   alt="Mockup premium Básico"
@@ -373,7 +374,7 @@ export default function Home() {
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Acesso vitalício + Bônus</span>
               </div>
               
-              <div className="mb-8 w-full">
+              <div className="mb-8 w-full animate-float">
                 <Image 
                   src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
                   alt="Mockup premium Pro"
