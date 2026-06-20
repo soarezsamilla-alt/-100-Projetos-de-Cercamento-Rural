@@ -47,7 +47,7 @@ export default function Home() {
           <Badge className="bg-primary/20 text-[#C0DD97] border-[#639922]/50 mb-6 px-3 py-0.5 text-xs font-bold tracking-[0.2em] uppercase rounded-full">
             Edição Premium 2026
           </Badge>
-          <h1 className="text-white text-5xl md:text-8xl mb-6 max-w-5xl mx-auto animate-fade-up">
+          <h1 className="text-white text-4xl md:text-7xl mb-6 max-w-5xl mx-auto animate-fade-up">
             +100 Projetos de<br />
             <span className="text-[#CCD62D]">Cercamento Rural</span><br />
             que transforma sua terra solta em propriedade produtiva
@@ -274,7 +274,7 @@ export default function Home() {
             <span className="text-xs font-bold tracking-[0.2em] text-[#3B6D11] uppercase block mb-4">Você produtor merece ainda mais</span>
             <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">Quem Garante o Plano Pro Leva Estes Bônus Estratégicos</h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
             {[
               { num: "01", title: "Tabela de Materiais", desc: "Lista exata de arame, postes e grampos para cada projeto.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988345139-ee7aff17-23ca-4923-bc05-4f26369ba184.png" },
               { num: "02", title: "Planilha de Custo", desc: "Calculadora editável que estima o custo total do cercamento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png" },
@@ -285,7 +285,7 @@ export default function Home() {
             ].map((b, idx) => (
               <Card 
                 key={idx} 
-                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.2),rgba(204,214,45,0.2))_border-box] p-8 relative overflow-hidden group min-h-[400px] flex flex-col justify-between shadow-sm hover:border-primary/30 transition-all duration-300 md:rounded-2xl"
+                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.2),rgba(204,214,45,0.2))_border-box] p-10 relative overflow-hidden group min-h-[420px] flex flex-col justify-between shadow-sm hover:border-primary/30 transition-all duration-300 md:rounded-2xl"
               >
                 <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
                   <div className="text-5xl font-headline">{b.num}</div>
@@ -300,7 +300,7 @@ export default function Home() {
                       alt={`Mão segurando ${b.title}`}
                       width={300}
                       height={220}
-                      className="w-full h-auto max-w-[200px] mx-auto transition-transform group-hover:scale-105 duration-500"
+                      className="w-full h-auto max-w-[220px] mx-auto transition-transform group-hover:scale-105 duration-500"
                       data-ai-hint="hand holding"
                     />
                   </div>
