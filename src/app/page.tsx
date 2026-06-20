@@ -353,7 +353,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Button variant="outline" className="w-full bg-white/10 border-white/20 hover:bg-white/20 text-white font-headline text-xl h-14">
+              <Button variant="outline" className="w-full bg-white/10 border-white/20 hover:bg-white/20 text-white font-headline text-xl h-14 animate-pulse-button">
                 Garantir Básico
               </Button>
             </Card>
