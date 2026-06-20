@@ -290,6 +290,20 @@ export default function Home() {
                   <div className="text-8xl font-headline">{b.num}</div>
                 </div>
                 <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[10px] tracking-widest uppercase mb-4">Bônus {b.num}</Badge>
+                
+                {idx === 0 && (
+                  <div className="mb-6 -mt-2">
+                    <Image 
+                      src="https://www.image2url.com/r2/default/images/1781988345139-ee7aff17-23ca-4923-bc05-4f26369ba184.png"
+                      alt="Mão segurando Tabela de Materiais"
+                      width={400}
+                      height={300}
+                      className="w-full h-auto"
+                      data-ai-hint="hand holding"
+                    />
+                  </div>
+                )}
+
                 <h3 className="text-lg font-bold mb-2">{b.title}</h3>
                 <p className="text-sm text-[#444441] leading-relaxed mb-6">{b.desc}</p>
                 <div className="text-xs font-semibold">
@@ -485,7 +499,7 @@ export default function Home() {
               { q: "Preciso ter experiência para usar os projetos?", a: "Não. Os projetos foram desenhados para qualquer produtor executar, independente de experiência técnica. Se você consegue ler uma planta com medidas, você consegue cercar sua terra." },
               { q: "Os projetos servem para qualquer região do Brasil?", a: "Sim. Temos projetos adaptados para Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa, considerando as variações de solo e material regional." },
               { q: "Em que formato o material é entregue?", a: "O material é entregue em PDF de alta resolução, pronto para visualizar no celular, tablet ou computador, além de ser otimizado para impressão." },
-              { q: "Já tenho o Pack de Sítios Produtivos. Vale comprar esse?", a: "Com certeza — os dois se complementam. O Pack de Sítios diz ONDE cada zona fica. Os Projetos de Cercamento dizem COMO delimitar cada uma dessas zonas." }
+              { q: "Já tenho o Pack de Sítios Produtivos. Vale comprar esse?", a: "Com certeza — os dois se complementam. O Pack de Sítios diz ONDE cada zona fica. Os Projetos de Cercamento dizer COMO delimitar cada uma dessas zonas." }
             ].map((faq, i) => (
               <AccordionItem key={i} value={`item-${i}`} className="bg-white border mb-2 rounded-lg px-6">
                 <AccordionTrigger className="text-left font-bold py-6 hover:no-underline">{faq.q}</AccordionTrigger>

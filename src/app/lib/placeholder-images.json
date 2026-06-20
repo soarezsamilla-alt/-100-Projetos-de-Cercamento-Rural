@@ -29,6 +29,12 @@
       "description": "Ricardo Almeida, Engenheiro Agrônomo",
       "imageUrl": "https://picsum.photos/seed/ricardo/200/200",
       "imageHint": "man farmer"
+    },
+    {
+      "id": "bonus-01-hand",
+      "description": "Mão segurando tabela de materiais",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781988345139-ee7aff17-23ca-4923-bc05-4f26369ba184.png",
+      "imageHint": "hand holding"
     }
   ]
 }
