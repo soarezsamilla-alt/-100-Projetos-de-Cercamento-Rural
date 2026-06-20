@@ -141,7 +141,7 @@ export default function Home() {
           
           <div className="mt-16 p-6 bg-[#EAF3DE] border border-[#C0DD97] rounded-xl max-w-2xl mx-auto">
             <p className="text-[#27500A] text-sm">
-              <strong>Observação importante:</strong> Todos os +100 projetos seguem este padrão editorial premium com medidas em metros e especificação completa de material.
+              <strong>Observação importante:</strong> Todos os +100 projetos seguem este padrão editorial premium with medidas em metros e especificação completa de material.
             </p>
           </div>
         </div>
@@ -397,7 +397,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Button className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-xl h-14 shadow-lg">
+              <Button className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-xl h-14 shadow-lg animate-pulse-button">
                 Quero o Plano Pro
               </Button>
               <p className="mt-4 text-xs text-[#CCD62D] font-bold animate-pulse text-center uppercase tracking-tighter">
@@ -421,7 +421,7 @@ export default function Home() {
               <h2 className="text-3xl text-[#27500A] mb-2">Ricardo Almeida</h2>
               <div className="text-[#3B6D11] font-bold text-sm mb-6 uppercase tracking-wider">Engenheiro Agrônomo · Especialista em Planejamento</div>
               <p className="text-[#444441] leading-relaxed mb-8">
-                Engenheiro agrônomo with mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
+                Engenheiro agrônomo com mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
               </p>
               <div className="flex flex-wrap gap-8">
                 <div>
@@ -478,7 +478,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed">
-              Se em até 7 dias você achar que não vale o investmento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>
