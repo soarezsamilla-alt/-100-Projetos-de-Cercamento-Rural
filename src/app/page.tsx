@@ -56,15 +56,17 @@ export default function Home() {
           </p>
 
           <div className="mb-12 animate-fade-up [animation-delay:150ms] max-w-7xl mx-auto">
-            <Image 
-              src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
-              alt="Mockup premium dos projetos de cercamento rural"
-              width={1400}
-              height={840}
-              className="w-full h-auto"
-              priority
-              data-ai-hint="product mockup"
-            />
+            <div className="animate-float">
+              <Image 
+                src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
+                alt="Mockup premium dos projetos de cercamento rural"
+                width={1400}
+                height={840}
+                className="w-full h-auto"
+                priority
+                data-ai-hint="product mockup"
+              />
+            </div>
           </div>
 
           <div className="flex flex-col items-center gap-4 animate-fade-up [animation-delay:200ms]">
@@ -135,8 +137,8 @@ export default function Home() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="flex -left-4 md:-left-12 h-10 w-10 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
-            <CarouselNext className="flex -right-4 md:-right-12 h-10 w-10 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
+            <CarouselPrevious className="flex -left-4 md:-left-12 h-8 w-8 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
+            <CarouselNext className="flex -right-4 md:-right-12 h-8 w-8 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
           </Carousel>
           
           <div className="mt-16 p-6 bg-[#EAF3DE] border border-[#C0DD97] rounded-xl max-w-2xl mx-auto">
@@ -421,7 +423,7 @@ export default function Home() {
               <h2 className="text-3xl text-[#27500A] mb-2">Ricardo Almeida</h2>
               <div className="text-[#3B6D11] font-bold text-sm mb-6 uppercase tracking-wider">Engenheiro Agrônomo · Especialista em Planejamento</div>
               <p className="text-[#444441] leading-relaxed mb-8">
-                Engenheiro agrônomo com mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
+                Engenheiro agrônomo with mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
               </p>
               <div className="flex flex-wrap gap-8">
                 <div>
