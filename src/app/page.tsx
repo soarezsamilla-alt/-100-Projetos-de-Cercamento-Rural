@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -116,21 +115,19 @@ export default function Home() {
             <CarouselContent>
               {sampleImages.map((src, idx) => (
                 <CarouselItem key={idx}>
-                  <div className="bg-[#F5F3EE] p-4 md:p-8 rounded-2xl flex items-center justify-center min-h-[400px] md:min-h-[550px]">
-                    <div className="relative w-full max-w-3xl aspect-[4/3] md:aspect-[3/2] rounded-xl overflow-hidden shadow-2xl border-4 border-white">
-                      <Image 
-                        src={src} 
-                        alt={`Amostra do projeto de cercamento ${idx + 1}`}
-                        fill
-                        className="object-contain bg-white"
-                        data-ai-hint="technical plan"
-                      />
-                    </div>
+                  <div className="relative w-full aspect-[4/3] md:aspect-[3/2] flex items-center justify-center">
+                    <Image 
+                      src={src} 
+                      alt={`Amostra do projeto de cercamento ${idx + 1}`}
+                      fill
+                      className="object-contain"
+                      data-ai-hint="technical plan"
+                    />
                   </div>
                 </CarouselItem>
               ))}
             </CarouselContent>
-            < CarouselPrevious className="hidden md:flex -left-12 h-12 w-12" />
+            <CarouselPrevious className="hidden md:flex -left-12 h-12 w-12" />
             <CarouselNext className="hidden md:flex -right-12 h-12 w-12" />
           </Carousel>
           
@@ -272,7 +269,7 @@ export default function Home() {
               { num: "02", title: "Planilha de Custo", desc: "Calculadora editável que estima o custo total do cercamento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png" },
               { num: "03", title: "Guia Cerca Elétrica", desc: "Como dimensionar eletrificador e aterramento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png" },
               { num: "04", title: "Manual de Manutenção", desc: "Como aumentar a vida útil da sua cerca por years.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png" },
-              { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988843477-dd6afb0b-f1b4-4349-b9d3-4de62682aadc.png" },
+              { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988843477-source-url-unknown.png" }, // Image will be replaced by user later or kept as is
               { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png" }
             ].map((b, idx) => (
               <Card 
@@ -473,7 +470,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed">
-              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investmento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>
