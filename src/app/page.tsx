@@ -44,7 +44,7 @@ export default function Home() {
       {/* HERO */}
       <section className="relative bg-[#1a3d08] py-20 md:py-32 overflow-hidden hero-pattern">
         <div className="container mx-auto px-4 relative z-10 text-center">
-          <Badge className="bg-primary/20 text-[#C0DD97] border-[#639922]/50 mb-6 px-4 py-1 text-sm font-bold tracking-[0.2em] uppercase rounded-full">
+          <Badge className="bg-primary/20 text-[#C0DD97] border-[#639922]/50 mb-6 px-3 py-0.5 text-xs font-bold tracking-[0.2em] uppercase rounded-full">
             Edição Premium 2026
           </Badge>
           <h1 className="text-white text-4xl md:text-7xl mb-6 max-w-5xl mx-auto animate-fade-up">
