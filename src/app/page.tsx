@@ -29,7 +29,7 @@ export default function Home() {
     "https://www.image2url.com/r2/default/images/1781989584372-6e814638-793a-423a-9572-3c81fb0c0346.png",
     "https://www.image2url.com/r2/default/images/1781989610736-b5a9da48-5b7a-4bae-ad78-2831faf73e27.png",
     "https://www.image2url.com/r2/default/images/1781989635777-9cb9c43b-cc94-4969-a4d4-613ce972e4e4.png",
-    "https://www.image2url.com/r2/default/images/1781989665146-b1c156 thin-36fe-43f9-bc31-8d82bee523e4.png",
+    "https://www.image2url.com/r2/default/images/1781989665146-b1c156da-36fe-43f9-bc31-8d82bee523e4.png",
     "https://www.image2url.com/r2/default/images/1781989704480-d94802a0-2c5f-4bb0-aadd-d9eaa13a26f1.jpeg",
     "https://www.image2url.com/r2/default/images/1781989730280-bcd413ca-eafd-415b-9643-f60f848b914a.png",
     "https://www.image2url.com/r2/default/images/1781989748882-58f75c02-c482-4a56-959c-0c2d84b91a70.png",
@@ -256,7 +256,7 @@ export default function Home() {
             ))}
           </div>
           <div className="mt-16 text-center">
-            <Button size="lg" asChild className="bg-[#3B6D11] text-white hover:bg-[#27500A] font-headline text-2xl h-16 px-12 rounded-lg">
+            <Button size="lg" asChild className="bg-[#3B6D11] text-white hover:bg-[#27500A] font-headline text-2xl h-16 px-12 rounded-lg animate-pulse-button">
               <a href="#pricing">Quero Meu Projeto por R$ 9,90</a>
             </Button>
             <p className="mt-4 text-xs text-[#444441] font-semibold uppercase tracking-widest">Acesso vitalício · Download imediato</p>
