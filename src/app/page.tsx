@@ -111,11 +111,11 @@ export default function Home() {
           <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">Veja Exemplos Reais das Páginas do Projeto</h2>
           <p className="text-[#444441] text-lg max-w-2xl mx-auto mb-16">Padrão editorial profissional — medidas visíveis, zonas identificadas e especificação de material.</p>
 
-          <Carousel className="max-w-6xl mx-auto px-4 md:px-12 relative group">
+          <Carousel className="max-w-[1400px] mx-auto px-4 md:px-12 relative group">
             <CarouselContent>
               {sampleImages.map((src, idx) => (
                 <CarouselItem key={idx}>
-                  <div className="relative w-full h-[350px] md:h-[750px] flex items-center justify-center">
+                  <div className="relative w-full h-[500px] md:h-[900px] flex items-center justify-center">
                     <Image 
                       src={src} 
                       alt={`Amostra do projeto de cercamento ${idx + 1}`}
@@ -270,37 +270,37 @@ export default function Home() {
               { num: "02", title: "Planilha de Custo", desc: "Calculadora editável que estima o custo total do cercamento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png" },
               { num: "03", title: "Guia Cerca Elétrica", desc: "Como dimensionar eletrificador e aterramento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png" },
               { num: "04", title: "Manual de Manutenção", desc: "Como aumentar a vida útil da sua cerca por years.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png" },
-              { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988843477-source-url-unknown.png" },
+              { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988843477-dd6afb0b-f1b4-4349-b9d3-4de62682aadc.png" },
               { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png" }
             ].map((b, idx) => (
               <Card 
                 key={idx} 
-                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.4),rgba(204,214,45,0.4))_border-box] p-6 relative overflow-hidden group min-h-[300px] flex flex-col justify-between shadow-[0_0_15px_-5px_rgba(204,214,45,0.2)] hover:border-primary transition-all duration-300"
+                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.2),rgba(204,214,45,0.2))_border-box] p-4 relative overflow-hidden group min-h-[240px] flex flex-col justify-between shadow-sm hover:border-primary/30 transition-all duration-300 md:rounded-xl"
               >
-                <div className="absolute top-0 right-0 p-3 opacity-5 group-hover:opacity-10 transition-opacity">
-                  <div className="text-5xl font-headline">{b.num}</div>
+                <div className="absolute top-0 right-0 p-2 opacity-5 group-hover:opacity-10 transition-opacity">
+                  <div className="text-3xl font-headline">{b.num}</div>
                 </div>
                 
                 <div>
-                  <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[9px] tracking-widest uppercase mb-3">Bônus {b.num}</Badge>
+                  <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[8px] tracking-widest uppercase mb-2">Bônus {b.num}</Badge>
                   
-                  <div className="mb-4">
+                  <div className="mb-2">
                     <Image 
                       src={b.image}
                       alt={`Mão segurando ${b.title}`}
-                      width={250}
-                      height={180}
-                      className="w-full h-auto max-w-[200px] mx-auto"
+                      width={180}
+                      height={130}
+                      className="w-full h-auto max-w-[140px] mx-auto"
                       data-ai-hint="hand holding"
                     />
                   </div>
 
-                  <h3 className="text-lg font-bold mb-2">{b.title}</h3>
-                  <p className="text-sm text-[#444441] leading-relaxed mb-4">{b.desc}</p>
+                  <h3 className="text-sm font-bold mb-1">{b.title}</h3>
+                  <p className="text-[11px] text-[#444441] leading-tight mb-2">{b.desc}</p>
                 </div>
                 
-                <div className="text-xs font-semibold mt-auto">
-                  <span className="text-[#444441]/50 line-through mr-2">{b.price}</span>
+                <div className="text-[10px] font-semibold mt-auto">
+                  <span className="text-[#444441]/50 line-through mr-1">{b.price}</span>
                   <span className="text-[#3B6D11] uppercase tracking-wider">Grátis</span>
                 </div>
               </Card>
