@@ -111,11 +111,11 @@ export default function Home() {
           <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">Veja Exemplos Reais das Páginas do Projeto</h2>
           <p className="text-[#444441] text-lg max-w-2xl mx-auto mb-16">Padrão editorial profissional — medidas visíveis, zonas identificadas e especificação de material.</p>
 
-          <Carousel className="max-w-[1400px] mx-auto px-4 md:px-12 relative group">
+          <Carousel className="max-w-[1600px] mx-auto px-4 md:px-12 relative group">
             <CarouselContent>
               {sampleImages.map((src, idx) => (
                 <CarouselItem key={idx}>
-                  <div className="relative w-full h-[500px] md:h-[900px] flex items-center justify-center">
+                  <div className="relative w-full h-[600px] md:h-[1100px] flex items-center justify-center">
                     <Image 
                       src={src} 
                       alt={`Amostra do projeto de cercamento ${idx + 1}`}
