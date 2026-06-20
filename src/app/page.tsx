@@ -490,7 +490,7 @@ export default function Home() {
       {/* DELIVERY SECTION */}
       <section className="py-24 bg-[#0a1405]">
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto bg-black/40 border border-[#CCD62D]/30 rounded-3xl p-10 md:p-16 relative overflow-hidden">
+          <div className="max-w-2xl mx-auto bg-black/40 border border-[#CCD62D]/30 rounded-3xl p-8 md:p-12 relative overflow-hidden">
              {/* Background Download Icon Watermark */}
              <Download className="absolute top-1/2 -right-10 -translate-y-1/2 h-64 w-64 text-[#CCD62D]/5 -rotate-12 pointer-events-none" />
 
