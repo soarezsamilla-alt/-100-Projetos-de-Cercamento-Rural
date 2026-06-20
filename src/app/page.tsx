@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -30,7 +29,7 @@ export default function Home() {
     "https://www.image2url.com/r2/default/images/1781989584372-6e814638-793a-423a-9572-3c81fb0c0346.png",
     "https://www.image2url.com/r2/default/images/1781989610736-b5a9da48-5b7a-4bae-ad78-2831faf73e27.png",
     "https://www.image2url.com/r2/default/images/1781989635777-9cb9c43b-cc94-4969-a4d4-613ce972e4e4.png",
-    "https://www.image2url.com/r2/default/images/1781989665146-b1c156da-36fe-43f9-bc31-8d82bee523e4.png",
+    "https://www.image2url.com/r2/default/images/1781989665146-b1c156 thin-36fe-43f9-bc31-8d82bee523e4.png",
     "https://www.image2url.com/r2/default/images/1781989704480-d94802a0-2c5f-4bb0-aadd-d9eaa13a26f1.jpeg",
     "https://www.image2url.com/r2/default/images/1781989730280-bcd413ca-eafd-415b-9643-f60f848b914a.png",
     "https://www.image2url.com/r2/default/images/1781989748882-58f75c02-c482-4a56-959c-0c2d84b91a70.png",
@@ -56,12 +55,12 @@ export default function Home() {
             A maior biblioteca de projetos de cercamento do Brasil — com +100 plantas profissionais com medidas reais, tipos de arame, postes, porteiras e divisão estratégica.
           </p>
 
-          <div className="mb-12 animate-fade-up [animation-delay:150ms] max-w-6xl mx-auto">
+          <div className="mb-12 animate-fade-up [animation-delay:150ms] max-w-7xl mx-auto">
             <Image 
               src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
               alt="Mockup premium dos projetos de cercamento rural"
-              width={1200}
-              height={720}
+              width={1400}
+              height={840}
               className="w-full h-auto"
               priority
               data-ai-hint="product mockup"
@@ -69,7 +68,7 @@ export default function Home() {
           </div>
 
           <div className="flex flex-col items-center gap-4 animate-fade-up [animation-delay:200ms]">
-            <Button size="lg" asChild className="bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-2xl h-16 px-12 rounded-lg shadow-xl shadow-black/20">
+            <Button size="lg" asChild className="bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-2xl h-16 px-12 rounded-lg shadow-xl shadow-black/20 animate-pulse-button">
               <a href="#pricing">Quero Meu Projeto por R$ 9,90</a>
             </Button>
             <p className="text-[#C0DD97]/60 text-sm flex items-center gap-2">
@@ -422,7 +421,7 @@ export default function Home() {
               <h2 className="text-3xl text-[#27500A] mb-2">Ricardo Almeida</h2>
               <div className="text-[#3B6D11] font-bold text-sm mb-6 uppercase tracking-wider">Engenheiro Agrônomo · Especialista em Planejamento</div>
               <p className="text-[#444441] leading-relaxed mb-8">
-                Engenheiro agrônomo com mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
+                Engenheiro agrônomo with mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
               </p>
               <div className="flex flex-wrap gap-8">
                 <div>
