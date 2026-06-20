@@ -39,7 +39,7 @@ export default function Home() {
             A maior biblioteca de projetos de cercamento do Brasil — com +100 plantas profissionais com medidas reais, tipos de arame, postes, porteiras e divisão estratégica.
           </p>
 
-          {/* MOCKUP IMAGE - NO BACKGROUND WRAPPER */}
+          {/* MOCKUP IMAGE - CLEAN */}
           <div className="mb-12 animate-fade-up [animation-delay:150ms] max-w-4xl mx-auto">
             <Image 
               src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
@@ -356,6 +356,19 @@ export default function Home() {
                   </div>
                 )}
 
+                {idx === 5 && (
+                  <div className="mb-6 -mt-2">
+                    <Image 
+                      src="https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png"
+                      alt="Mão segurando Checklist de Execução"
+                      width={400}
+                      height={300}
+                      className="w-full h-auto"
+                      data-ai-hint="hand holding"
+                    />
+                  </div>
+                )}
+
                 <h3 className="text-lg font-bold mb-2">{b.title}</h3>
                 <p className="text-sm text-[#444441] leading-relaxed mb-6">{b.desc}</p>
                 <div className="text-xs font-semibold">
@@ -424,7 +437,7 @@ export default function Home() {
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Acesso vitalício + Bônus</span>
               </div>
               
-              {/* CARD MOCKUP IMAGE - NO WRAPPER BACKGROUND */}
+              {/* CARD MOCKUP IMAGE - CLEAN PRO */}
               <div className="mb-8 w-full">
                 <Image 
                   src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 

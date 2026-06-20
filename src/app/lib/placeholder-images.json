@@ -59,6 +59,12 @@
       "description": "Mão segurando guia de piquetes",
       "imageUrl": "https://www.image2url.com/r2/default/images/1781988843477-dd6afb0b-f1b4-4349-b9d3-4de62682aadc.png",
       "imageHint": "hand holding"
+    },
+    {
+      "id": "bonus-06-hand",
+      "description": "Mão segurando checklist de execução",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png",
+      "imageHint": "hand holding"
     }
   ]
 }
