@@ -1,4 +1,3 @@
-
 {
   "placeholderImages": [
     {
@@ -53,6 +52,12 @@
       "id": "bonus-04-hand",
       "description": "Mão segurando manual de manutenção",
       "imageUrl": "https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png",
+      "imageHint": "hand holding"
+    },
+    {
+      "id": "bonus-05-hand",
+      "description": "Mão segurando guia de piquetes",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781988843477-dd6afb0b-f1b4-4349-b9d3-4de62682aadc.png",
       "imageHint": "hand holding"
     }
   ]
