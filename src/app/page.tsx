@@ -264,7 +264,7 @@ export default function Home() {
             <span className="text-xs font-bold tracking-[0.2em] text-[#3B6D11] uppercase block mb-4">Você produtor merece ainda mais</span>
             <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">Quem Garante o Plano Pro Leva Estes Bônus Estratégicos</h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
             {[
               { num: "01", title: "Tabela de Materiais", desc: "Lista exata de arame, postes e grampos para cada projeto.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988345139-ee7aff17-23ca-4923-bc05-4f26369ba184.png" },
               { num: "02", title: "Planilha de Custo", desc: "Calculadora editável que estima o custo total do cercamento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png" },
@@ -275,33 +275,33 @@ export default function Home() {
             ].map((b, idx) => (
               <Card 
                 key={idx} 
-                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.2),rgba(204,214,45,0.2))_border-box] p-4 relative overflow-hidden group min-h-[240px] flex flex-col justify-between shadow-sm hover:border-primary/30 transition-all duration-300 md:rounded-xl"
+                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.2),rgba(204,214,45,0.2))_border-box] p-10 relative overflow-hidden group min-h-[420px] flex flex-col justify-between shadow-sm hover:border-primary/30 transition-all duration-300 md:rounded-2xl"
               >
-                <div className="absolute top-0 right-0 p-2 opacity-5 group-hover:opacity-10 transition-opacity">
-                  <div className="text-3xl font-headline">{b.num}</div>
+                <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                  <div className="text-5xl font-headline">{b.num}</div>
                 </div>
                 
                 <div>
-                  <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[8px] tracking-widest uppercase mb-2">Bônus {b.num}</Badge>
+                  <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[10px] tracking-widest uppercase mb-4">Bônus {b.num}</Badge>
                   
-                  <div className="mb-2">
+                  <div className="mb-6">
                     <Image 
                       src={b.image}
                       alt={`Mão segurando ${b.title}`}
-                      width={180}
-                      height={130}
-                      className="w-full h-auto max-w-[140px] mx-auto"
+                      width={300}
+                      height={220}
+                      className="w-full h-auto max-w-[220px] mx-auto transition-transform group-hover:scale-105 duration-500"
                       data-ai-hint="hand holding"
                     />
                   </div>
 
-                  <h3 className="text-sm font-bold mb-1">{b.title}</h3>
-                  <p className="text-[11px] text-[#444441] leading-tight mb-2">{b.desc}</p>
+                  <h3 className="text-xl font-bold mb-3">{b.title}</h3>
+                  <p className="text-sm text-[#444441] leading-relaxed mb-4">{b.desc}</p>
                 </div>
                 
-                <div className="text-[10px] font-semibold mt-auto">
-                  <span className="text-[#444441]/50 line-through mr-1">{b.price}</span>
-                  <span className="text-[#3B6D11] uppercase tracking-wider">Grátis</span>
+                <div className="text-xs font-semibold mt-auto border-t pt-4">
+                  <span className="text-[#444441]/50 line-through mr-2">{b.price}</span>
+                  <span className="text-[#3B6D11] uppercase tracking-widest font-bold">Grátis</span>
                 </div>
               </Card>
             ))}
