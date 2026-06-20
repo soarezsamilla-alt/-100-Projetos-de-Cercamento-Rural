@@ -276,7 +276,7 @@ export default function Home() {
             <span className="text-xs font-bold tracking-[0.2em] text-[#3B6D11] uppercase block mb-4">Você produtor merece ainda mais</span>
             <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">Quem Garante o Plano Pro Leva Estes Bônus Estratégicos</h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
               { num: "01", title: "Tabela de Materiais", desc: "Lista exata de arame, postes e grampos para cada projeto.", price: "R$ 37,90" },
               { num: "02", title: "Planilha de Custo", desc: "Calculadora editável que estima o custo total do cercamento.", price: "R$ 37,90" },
@@ -285,7 +285,10 @@ export default function Home() {
               { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90" },
               { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90" }
             ].map((b, idx) => (
-              <Card key={idx} className="bg-white border-[#D3D1C7] p-4 relative overflow-hidden group min-h-[300px] flex flex-col justify-between">
+              <Card 
+                key={idx} 
+                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.4),rgba(204,214,45,0.4))_border-box] p-6 relative overflow-hidden group min-h-[300px] flex flex-col justify-between shadow-[0_0_15px_-5px_rgba(204,214,45,0.2)]"
+              >
                 <div className="absolute top-0 right-0 p-3 opacity-5 group-hover:opacity-10 transition-opacity">
                   <div className="text-5xl font-headline">{b.num}</div>
                 </div>
@@ -294,7 +297,7 @@ export default function Home() {
                   <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[9px] tracking-widest uppercase mb-3">Bônus {b.num}</Badge>
                   
                   {idx === 0 && (
-                    <div className="mb-3">
+                    <div className="mb-4">
                       <Image 
                         src="https://www.image2url.com/r2/default/images/1781988345139-ee7aff17-23ca-4923-bc05-4f26369ba184.png"
                         alt="Mão segurando Tabela de Materiais"
@@ -307,7 +310,7 @@ export default function Home() {
                   )}
 
                   {idx === 1 && (
-                    <div className="mb-3">
+                    <div className="mb-4">
                       <Image 
                         src="https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png"
                         alt="Mão segurando Planilha de Custo"
@@ -320,7 +323,7 @@ export default function Home() {
                   )}
 
                   {idx === 2 && (
-                    <div className="mb-3">
+                    <div className="mb-4">
                       <Image 
                         src="https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png"
                         alt="Mão segurando Guia Cerca Elétrica"
@@ -333,7 +336,7 @@ export default function Home() {
                   )}
 
                   {idx === 3 && (
-                    <div className="mb-3">
+                    <div className="mb-4">
                       <Image 
                         src="https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png"
                         alt="Mão segurando Manual de Manutenção"
@@ -346,7 +349,7 @@ export default function Home() {
                   )}
 
                   {idx === 4 && (
-                    <div className="mb-3">
+                    <div className="mb-4">
                       <Image 
                         src="https://www.image2url.com/r2/default/images/1781988843477-dd6afb0b-f1b4-4349-b9d3-4de62682aadc.png"
                         alt="Mão segurando Guia de Piquetes"
@@ -359,7 +362,7 @@ export default function Home() {
                   )}
 
                   {idx === 5 && (
-                    <div className="mb-3">
+                    <div className="mb-4">
                       <Image 
                         src="https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png"
                         alt="Mão segurando Checklist de Execução"
@@ -371,11 +374,11 @@ export default function Home() {
                     </div>
                   )}
 
-                  <h3 className="text-base font-bold mb-1">{b.title}</h3>
-                  <p className="text-xs text-[#444441] leading-tight mb-3">{b.desc}</p>
+                  <h3 className="text-lg font-bold mb-2">{b.title}</h3>
+                  <p className="text-sm text-[#444441] leading-relaxed mb-4">{b.desc}</p>
                 </div>
                 
-                <div className="text-[10px] font-semibold mt-auto">
+                <div className="text-xs font-semibold mt-auto">
                   <span className="text-[#444441]/50 line-through mr-2">{b.price}</span>
                   <span className="text-[#3B6D11] uppercase tracking-wider">Grátis</span>
                 </div>
