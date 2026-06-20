@@ -19,7 +19,11 @@ import {
   Star,
   Users,
   LayoutGrid,
-  Mountain
+  Mountain,
+  Ruler,
+  DraftingCompass,
+  Instagram,
+  Mail
 } from "lucide-react";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
@@ -47,7 +51,7 @@ export default function Home() {
           <Badge className="bg-primary/20 text-[#C0DD97] border-[#639922]/50 mb-6 px-3 py-0.5 text-xs font-bold tracking-[0.2em] uppercase rounded-full">
             Edição Premium 2026
           </Badge>
-          <h1 className="text-white text-4xl md:text-7xl mb-6 max-w-5xl mx-auto animate-fade-up">
+          <h1 className="text-white text-4xl md:text-7xl mb-6 max-w-5xl mx-auto animate-fade-up leading-tight">
             +100 Projetos de<br />
             <span className="text-[#CCD62D]">Cercamento Rural</span><br />
             que transforma sua terra solta em propriedade produtiva
@@ -125,7 +129,7 @@ export default function Home() {
             <CarouselContent>
               {sampleImages.map((src, idx) => (
                 <CarouselItem key={idx}>
-                  <div className="relative w-full h-[600px] md:h-[1100px] flex items-center justify-center">
+                  <div className="relative w-full h-[400px] md:h-[800px] flex items-center justify-center">
                     <Image 
                       src={src} 
                       alt={`Amostra do projeto de cercamento ${idx + 1}`}
@@ -144,7 +148,7 @@ export default function Home() {
           
           <div className="mt-16 p-6 bg-[#EAF3DE] border border-[#C0DD97] rounded-xl max-w-2xl mx-auto">
             <p className="text-[#27500A] text-sm">
-              <strong>Observação importante:</strong> Todos os +100 projetos seguem este padrão editorial premium with medidas em metros e especificação completa de material.
+              <strong>Observação importante:</strong> Todos os +100 projetos seguem este padrão editorial premium com medidas em metros e especificação completa de material.
             </p>
           </div>
         </div>
@@ -279,7 +283,7 @@ export default function Home() {
               { num: "01", title: "Tabela de Materiais", desc: "Lista exata de arame, postes e grampos para cada projeto.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988345139-ee7aff17-23ca-4923-bc05-4f26369ba184.png" },
               { num: "02", title: "Planilha de Custo", desc: "Calculadora editável que estima o custo total do cercamento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png" },
               { num: "03", title: "Guia Cerca Elétrica", desc: "Como dimensionar eletrificador e aterramento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png" },
-              { num: "04", title: "Manual de Manutenção", desc: "Como aumentar a vida útil da sua cerca por years.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png" },
+              { num: "04", title: "Manual de Manutenção", desc: "Como aumentar a vida útil da sua cerca por anos.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png" },
               { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988843477-dd6afb0b-f1b4-4349-b9d3-4de62682aadc.png" },
               { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png" }
             ].map((b, idx) => (
@@ -424,7 +428,7 @@ export default function Home() {
               <h2 className="text-3xl text-[#27500A] mb-2">Ricardo Almeida</h2>
               <div className="text-[#3B6D11] font-bold text-sm mb-6 uppercase tracking-wider">Engenheiro Agrônomo · Especialista em Planejamento</div>
               <p className="text-[#444441] leading-relaxed mb-8">
-                Engenheiro agrônomo with mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
+                Engenheiro agrônomo com mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
               </p>
               <div className="flex flex-wrap gap-8">
                 <div>
@@ -445,29 +449,125 @@ export default function Home() {
         </div>
       </section>
 
-      {/* DELIVERY STEPS */}
-      <section className="py-24 bg-[#F5F3EE]">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <span className="text-xs font-bold tracking-[0.2em] text-[#3B6D11] uppercase block mb-4">Entrega imediata</span>
-            <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">Como Você Recebe o Material</h2>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
-            {[
-              { icon: <ShieldCheck />, title: "Pagamento Confirmado", desc: "Acesso liberado segundos após a confirmação." },
-              { icon: <MessageSquare />, title: "E-mail e WhatsApp", desc: "Enviados automaticamente para você." },
-              { icon: <Download />, title: "Acesso Vitalício", desc: "Baixe e consulte quando e onde quiser." },
-              { icon: <Users />, title: "Suporte VIP", desc: "Canal exclusivo para tirar suas dúvidas." }
-            ].map((step, idx) => (
-              <div key={idx} className="text-center relative">
-                {idx < 3 && <div className="hidden md:block absolute top-1/4 right-[-20px] text-[#C0DD97] text-2xl">→</div>}
-                <div className="w-16 h-16 bg-[#EAF3DE] border-2 border-[#C0DD97] rounded-full flex items-center justify-center mx-auto mb-6 text-[#27500A]">
-                  <span className="text-xl font-headline">{idx + 1}</span>
+      {/* INSTAGRAM SECTION */}
+      <section className="py-24 bg-[#0a1405] text-white overflow-hidden">
+        <div className="container mx-auto px-4 text-center">
+          <Badge className="bg-[#CCD62D]/10 text-[#CCD62D] border-[#CCD62D]/20 mb-6 px-3 py-0.5 text-[10px] font-bold tracking-[0.2em] uppercase rounded-full">
+            📱 Acompanhe de perto
+          </Badge>
+          <h2 className="text-4xl md:text-6xl mb-6 font-headline leading-tight">
+            Nos siga no Instagram e veja o <span className="text-[#CCD62D]">Rural Planner em ação</span>
+          </h2>
+          <p className="text-white/60 text-lg max-w-2xl mx-auto mb-16 italic">
+            Dicas de planejamento rural, projetos reais e conteúdo exclusivo toda semana. Ficou com dúvida? É só chamar por lá.
+          </p>
+
+          <div className="max-w-2xl mx-auto relative group">
+            {/* Gradient Border Overlay */}
+            <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] rounded-3xl opacity-75 blur-sm group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+            
+            <Card className="relative bg-[#151814] border-none rounded-3xl overflow-hidden text-white p-8">
+              <div className="flex flex-col items-center mb-8">
+                <div className="w-24 h-24 rounded-full p-1 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] mb-4">
+                  <div className="w-full h-full rounded-full bg-[#151814] flex items-center justify-center overflow-hidden border-2 border-[#151814]">
+                    <div className="text-[#CCD62D] font-headline text-3xl">RP</div>
+                  </div>
                 </div>
-                <h4 className="text-sm font-bold mb-2 uppercase tracking-wide">{step.title}</h4>
-                <p className="text-xs text-[#444441] leading-relaxed">{step.desc}</p>
+                <h3 className="text-xl font-bold">Rural Planner</h3>
+                <p className="text-[#CCD62D] text-sm font-medium">@ruralplanner.oficial</p>
+                
+                <div className="mt-4 flex flex-col items-center gap-1 text-xs text-white/70">
+                  <p>🚜 Planejamento rural do jeito certo</p>
+                  <p>📐 +100 projetos profissionais de sítios</p>
+                </div>
               </div>
-            ))}
+
+              <div className="grid grid-cols-3 gap-1 mb-8 border-t border-b border-white/10 py-4">
+                <div className="text-center">
+                  <div className="text-lg font-bold text-[#CCD62D]">+100</div>
+                  <div className="text-[10px] uppercase tracking-widest text-white/40">Projetos</div>
+                </div>
+                <div className="text-center">
+                  <div className="text-lg font-bold text-[#CCD62D]">12 mil</div>
+                  <div className="text-[10px] uppercase tracking-widest text-white/40">Produtores</div>
+                </div>
+                <div className="text-center">
+                  <div className="text-lg font-bold text-[#CCD62D]">15+</div>
+                  <div className="text-[10px] uppercase tracking-widest text-white/40">Anos Exp.</div>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-3 gap-2 mb-8">
+                {[1, 2, 3].map((i) => (
+                  <div key={i} className="aspect-square bg-white/5 rounded-lg flex items-center justify-center overflow-hidden">
+                     {i === 1 && <Sprout className="h-6 w-6 text-[#CCD62D]/40" />}
+                     {i === 2 && <DraftingCompass className="h-6 w-6 text-[#CCD62D]/40" />}
+                     {i === 3 && <Beef className="h-6 w-6 text-[#CCD62D]/40" />}
+                  </div>
+                ))}
+              </div>
+
+              <Button className="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:opacity-90 font-bold py-6 rounded-xl h-auto">
+                 <Instagram className="mr-2 h-5 w-5" /> VER @RURALPLANNER.OFICIAL NO INSTAGRAM
+              </Button>
+              <p className="mt-4 text-[10px] text-white/30 italic">Ficou com dúvida? Fala com a gente direto no perfil!</p>
+            </Card>
+          </div>
+
+          <div className="mt-20 text-[10px] md:text-xs font-bold tracking-[0.3em] text-[#CCD62D]/40 uppercase">
+            CONTEÚDO NOVO TODA SEMANA - DICAS REAIS DE PLANEJAMENTO RURAL - SEM ENROLAÇÃO
+          </div>
+        </div>
+      </section>
+
+      {/* DELIVERY SECTION */}
+      <section className="py-24 bg-[#0a1405]">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto bg-black/40 border border-[#CCD62D]/30 rounded-3xl p-10 md:p-16 relative overflow-hidden">
+             {/* Background Download Icon Watermark */}
+             <Download className="absolute top-1/2 -right-10 -translate-y-1/2 h-64 w-64 text-[#CCD62D]/5 -rotate-12 pointer-events-none" />
+
+             <div className="relative z-10">
+                <Badge className="bg-[#CCD62D] text-[#1a3d08] mb-8 px-4 py-1 text-[10px] font-bold tracking-[0.2em] uppercase rounded-sm">
+                  ENTREGA IMEDIATA
+                </Badge>
+                
+                <h2 className="text-4xl md:text-5xl text-white mb-8 font-headline leading-tight">
+                  Como Você <span className="text-[#CCD62D]">Recebe o Material</span>
+                </h2>
+
+                <div className="flex gap-4 mb-12">
+                  <div className="w-12 h-12 rounded-full border border-[#CCD62D]/30 flex items-center justify-center text-[#CCD62D]">
+                    <Mail className="h-5 w-5" />
+                  </div>
+                  <div className="w-12 h-12 rounded-full border border-[#CCD62D]/30 flex items-center justify-center text-[#CCD62D]">
+                    <MessageSquare className="h-5 w-5" />
+                  </div>
+                </div>
+
+                <div className="space-y-8">
+                  {[
+                    { title: "PAGAMENTO CONFIRMADO", desc: "Acesso liberado segundos após a confirmação." },
+                    { title: "E-MAIL E WHATSAPP", desc: "Enviados automaticamente no seu e-mail e whatsapp para você." },
+                    { title: "ACESSO VITALÍCIO", desc: "Assista e baixe os projetos quando e onde quiser." },
+                    { title: "SUPORTE VIP", desc: "Canal exclusivo para tirar suas dúvidas." }
+                  ].map((step, idx) => (
+                    <div key={idx} className="flex gap-6 items-start group">
+                      <div className="w-8 h-8 rounded-full bg-[#CCD62D] text-[#1a3d08] flex items-center justify-center shrink-0 font-bold text-sm">
+                        {idx + 1}
+                      </div>
+                      <div>
+                        <h3 className="text-[#CCD62D] font-bold text-sm mb-1 uppercase tracking-wider">{step.title}</h3>
+                        <p className="text-white/60 text-sm leading-relaxed">{step.desc}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="mt-16 pt-8 border-t border-white/10 flex items-center gap-2 text-[10px] font-bold text-white/30 uppercase tracking-[0.2em]">
+                   <ShieldCheck className="h-4 w-4 text-[#CCD62D]" /> SISTEMA DE ENTREGA 100% SEGURO
+                </div>
+             </div>
           </div>
         </div>
       </section>
@@ -496,7 +596,7 @@ export default function Home() {
           </div>
           <Accordion type="single" collapsible className="max-w-3xl mx-auto">
             {[
-              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos with acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
+              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos com acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
               { q: "Preciso ter experiência para usar os projetos?", a: "Não. Os projetos foram desenhados para qualquer produtor executar, independente de experiência técnica. Se você consegue ler uma planta com medidas, você consegue cercar sua terra." },
               { q: "Os projetos servem para qualquer região do Brasil?", a: "Sim. Temos projetos adaptados para Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa, considerando as variações de solo e material regional." },
               { q: "Em que formato o material é entregue?", a: "O material é entregue em PDF de alta resolução, pronto para visualizar no celular, tablet ou computador, além de ser otimizado para impressão." },
