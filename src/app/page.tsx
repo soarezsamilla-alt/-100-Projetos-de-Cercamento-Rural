@@ -148,7 +148,7 @@ export default function Home() {
           
           <div className="mt-16 p-6 bg-[#EAF3DE] border border-[#C0DD97] rounded-xl max-w-2xl mx-auto">
             <p className="text-[#27500A] text-sm">
-              <strong>Observação importante:</strong> Todos os +100 projetos seguem este padrão editorial premium com medidas em metros e especificação completa de material.
+              <strong>Observação importante:</strong> Todos os +100 projetos seguem este padrão editorial premium with medidas em metros e especificação completa de material.
             </p>
           </div>
         </div>
@@ -473,8 +473,10 @@ export default function Home() {
                 ))}
               </div>
 
-              <Button className="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:opacity-90 font-bold py-3 rounded-xl h-auto animate-pulse-button text-[11px]">
-                 <Instagram className="mr-2 h-3 w-3" /> VER @RURALPLANNER.OFICIAL
+              <Button asChild className="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:opacity-90 font-bold py-3 rounded-xl h-auto animate-pulse-button text-[11px]">
+                 <a href="https://www.instagram.com/ruralplanner.oficial?igsh=MWgyMGVhY29rczRzZg%3D%3D&utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term=" target="_blank" rel="noopener noreferrer">
+                   <Instagram className="mr-2 h-3 w-3" /> VER @RURALPLANNER.OFICIAL
+                 </a>
               </Button>
               <p className="mt-3 text-[7px] text-white/30 italic">Ficou com dúvida? Fala com a gente direto no perfil!</p>
             </Card>
