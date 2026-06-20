@@ -42,6 +42,12 @@
       "description": "Mão segurando planilha de custo",
       "imageUrl": "https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png",
       "imageHint": "hand holding"
+    },
+    {
+      "id": "bonus-03-hand",
+      "description": "Mão segurando guia de cerca elétrica",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png",
+      "imageHint": "hand holding"
     }
   ]
 }

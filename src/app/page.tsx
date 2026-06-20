@@ -318,6 +318,19 @@ export default function Home() {
                   </div>
                 )}
 
+                {idx === 2 && (
+                  <div className="mb-6 -mt-2">
+                    <Image 
+                      src="https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png"
+                      alt="Mão segurando Guia Cerca Elétrica"
+                      width={400}
+                      height={300}
+                      className="w-full h-auto"
+                      data-ai-hint="hand holding"
+                    />
+                  </div>
+                )}
+
                 <h3 className="text-lg font-bold mb-2">{b.title}</h3>
                 <p className="text-sm text-[#444441] leading-relaxed mb-6">{b.desc}</p>
                 <div className="text-xs font-semibold">
@@ -437,7 +450,7 @@ export default function Home() {
               <h2 className="text-3xl text-[#27500A] mb-2">Ricardo Almeida</h2>
               <div className="text-[#3B6D11] font-bold text-sm mb-6 uppercase tracking-wider">Engenheiro Agrônomo · Especialista em Planejamento</div>
               <p className="text-[#444441] leading-relaxed mb-8">
-                Engenheiro agrônomo com mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
+                Engenheiro agrônomo with mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
               </p>
               <div className="flex flex-wrap gap-8">
                 <div>
