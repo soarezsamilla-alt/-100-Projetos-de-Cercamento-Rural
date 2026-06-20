@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -429,11 +428,11 @@ export default function Home() {
             Dicas de planejamento rural, projetos reais e conteúdo exclusivo toda semana. Ficou com dúvida? É só chamar por lá.
           </p>
 
-          <div className="max-w-sm mx-auto relative group">
+          <div className="max-w-lg mx-auto relative group">
             {/* Gradient Border Overlay */}
             <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] rounded-3xl opacity-75 blur-sm group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
             
-            <Card className="relative bg-[#151814] border-none rounded-3xl overflow-hidden text-white p-6">
+            <Card className="relative bg-[#151814] border-none rounded-3xl overflow-hidden text-white p-8">
               <div className="flex flex-col items-center mb-6">
                 <div className="w-16 h-16 rounded-full p-1 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] mb-4">
                   <div className="w-full h-full rounded-full bg-[#151814] flex items-center justify-center overflow-hidden border-2 border-[#151814]">
