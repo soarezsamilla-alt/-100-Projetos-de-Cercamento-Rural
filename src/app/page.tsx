@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -22,6 +23,19 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 import Image from "next/image";
 
 export default function Home() {
+  const sampleImages = [
+    "https://www.image2url.com/r2/default/images/1781989584372-6e814638-793a-423a-9572-3c81fb0c0346.png",
+    "https://www.image2url.com/r2/default/images/1781989610736-b5a9da48-5b7a-4bae-ad78-2831faf73e27.png",
+    "https://www.image2url.com/r2/default/images/1781989635777-9cb9c43b-cc94-4969-a4d4-613ce972e4e4.png",
+    "https://www.image2url.com/r2/default/images/1781989665146-b1c156da-36fe-43f9-bc31-8d82bee523e4.png",
+    "https://www.image2url.com/r2/default/images/1781989704480-d94802a0-2c5f-4bb0-aadd-d9eaa13a26f1.jpeg",
+    "https://www.image2url.com/r2/default/images/1781989730280-bcd413ca-eafd-415b-9643-f60f848b914a.png",
+    "https://www.image2url.com/r2/default/images/1781989748882-58f75c02-c482-4a56-959c-0c2d84b91a70.png",
+    "https://www.image2url.com/r2/default/images/1781989767772-ace79253-15de-4eae-a866-6679f36381dc.png",
+    "https://www.image2url.com/r2/default/images/1781989787723-38bb21f8-c5df-431a-b6a1-5c39d2071fac.png",
+    "https://www.image2url.com/r2/default/images/1781989813616-6df0b781-3fb3-4f0f-9a25-bd7bed4624ee.png"
+  ];
+
   return (
     <div className="flex flex-col min-h-screen">
       {/* HERO */}
@@ -39,7 +53,6 @@ export default function Home() {
             A maior biblioteca de projetos de cercamento do Brasil — com +100 plantas profissionais com medidas reais, tipos de arame, postes, porteiras e divisão estratégica.
           </p>
 
-          {/* MOCKUP IMAGE - CLEAN */}
           <div className="mb-12 animate-fade-up [animation-delay:150ms] max-w-4xl mx-auto">
             <Image 
               src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
@@ -101,41 +114,18 @@ export default function Home() {
 
           <Carousel className="max-w-4xl mx-auto">
             <CarouselContent>
-              {[
-                { title: "Bovinos de Corte", area: "1 Hectare", bioma: "Cerrado", zones: "Piquete A — 2.500m²", specs: ["320m Arame", "42 Mourões", "4 Piquetes"] },
-                { title: "Ovinos e Caprinos", area: "0,5ha", bioma: "Caatinga", zones: "Divisão em 6 Piquetes", specs: ["240m Tela", "38 Moirões", "6 Piquetes"] },
-                { title: "Misto: Criação + Cultivo", area: "2 Hectares", bioma: "Mata Atlântica", zones: "Zona Animal + Vegetal", specs: ["580m Arame", "74 Mourões", "5 Zonas"] },
-                { title: "Cercamento Elétrico", area: "3 Hectares", bioma: "Cerrado", zones: "Sistema 5 Fios", specs: ["720m Fio", "1 Eletrificador", "8 Piquetes"] }
-              ].map((s, idx) => (
+              {sampleImages.map((src, idx) => (
                 <CarouselItem key={idx}>
-                  <div className="bg-[#F5F3EE] p-8 md:p-12 rounded-2xl flex items-center justify-center min-h-[450px]">
-                    <Card className="w-full max-w-xl border-[#D3D1C7] shadow-xl">
-                      <CardContent className="p-8 text-left">
-                        <div className="flex justify-between items-center border-b-2 border-[#EAF3DE] pb-4 mb-6">
-                          <h4 className="text-xl text-[#27500A] font-headline">Projeto {idx + 1} — {s.title}</h4>
-                          <Badge className="bg-[#EAF3DE] text-[#3B6D11] hover:bg-[#EAF3DE] font-bold text-[10px] tracking-wider uppercase">
-                            {s.area} · {s.bioma}
-                          </Badge>
-                        </div>
-                        <div className="bg-[#EAF3DE] border-2 border-dashed border-[#C0DD97] rounded-xl h-48 flex flex-col items-center justify-center relative overflow-hidden mb-6">
-                          <div className="grid grid-cols-4 grid-rows-3 absolute inset-0 opacity-20 pointer-events-none">
-                            {Array.from({length: 12}).map((_, i) => <div key={i} className="border-r border-b border-[#3B6D11]" />)}
-                          </div>
-                          <div className="relative z-10 text-center">
-                            <div className="bg-[#3B6D11] text-white px-4 py-2 rounded-lg font-bold text-sm mb-2">{s.zones}</div>
-                            <span className="text-[10px] font-semibold text-[#3B6D11] uppercase tracking-wider">Medidas Reais Aplicadas</span>
-                          </div>
-                        </div>
-                        <div className="grid grid-cols-3 gap-4">
-                          {s.specs.map((spec, sidx) => (
-                            <div key={sidx} className="bg-[#F5F3EE] p-3 rounded-lg text-center">
-                              <div className="text-[#27500A] font-headline text-lg">{spec.split(' ')[0]}</div>
-                              <div className="text-[10px] text-[#444441] font-bold uppercase">{spec.split(' ').slice(1).join(' ')}</div>
-                            </div>
-                          ))}
-                        </div>
-                      </CardContent>
-                    </Card>
+                  <div className="bg-[#F5F3EE] p-4 md:p-8 rounded-2xl flex items-center justify-center min-h-[400px] md:min-h-[550px]">
+                    <div className="relative w-full max-w-3xl aspect-[4/3] md:aspect-[3/2] rounded-xl overflow-hidden shadow-2xl border-4 border-white">
+                      <Image 
+                        src={src} 
+                        alt={`Amostra do projeto de cercamento ${idx + 1}`}
+                        fill
+                        className="object-contain bg-white"
+                        data-ai-hint="technical plan"
+                      />
+                    </div>
                   </div>
                 </CarouselItem>
               ))}
@@ -187,7 +177,7 @@ export default function Home() {
                 <h3 className="text-2xl text-[#27500A] mb-6 font-headline">Propriedade que Funciona</h3>
                 <ul className="space-y-4">
                   {[
-                    "Cada área delimitada with medida clara",
+                    "Cada área delimitada com medida clara",
                     "Material calculado — sem desperdício",
                     "Piquetes no tamanho certo para rotação",
                     "Porteiras posicionadas para manejo",
@@ -278,16 +268,16 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
-              { num: "01", title: "Tabela de Materiais", desc: "Lista exata de arame, postes e grampos para cada projeto.", price: "R$ 37,90" },
-              { num: "02", title: "Planilha de Custo", desc: "Calculadora editável que estima o custo total do cercamento.", price: "R$ 37,90" },
-              { num: "03", title: "Guia Cerca Elétrica", desc: "Como dimensionar eletrificador e aterramento.", price: "R$ 37,90" },
-              { num: "04", title: "Manual de Manutenção", desc: "Como aumentar a vida útil da sua cerca por years.", price: "R$ 37,90" },
-              { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90" },
-              { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90" }
+              { num: "01", title: "Tabela de Materiais", desc: "Lista exata de arame, postes e grampos para cada projeto.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988345139-ee7aff17-23ca-4923-bc05-4f26369ba184.png" },
+              { num: "02", title: "Planilha de Custo", desc: "Calculadora editável que estima o custo total do cercamento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png" },
+              { num: "03", title: "Guia Cerca Elétrica", desc: "Como dimensionar eletrificador e aterramento.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png" },
+              { num: "04", title: "Manual de Manutenção", desc: "Como aumentar a vida útil da sua cerca por years.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png" },
+              { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988843477-dd6afb0b-f1b4-4349-b9d3-4de62682aadc.png" },
+              { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png" }
             ].map((b, idx) => (
               <Card 
                 key={idx} 
-                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.4),rgba(204,214,45,0.4))_border-box] p-6 relative overflow-hidden group min-h-[300px] flex flex-col justify-between shadow-[0_0_15px_-5px_rgba(204,214,45,0.2)]"
+                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.4),rgba(204,214,45,0.4))_border-box] p-6 relative overflow-hidden group min-h-[300px] flex flex-col justify-between shadow-[0_0_15px_-5px_rgba(204,214,45,0.2)] hover:border-primary transition-all duration-300"
               >
                 <div className="absolute top-0 right-0 p-3 opacity-5 group-hover:opacity-10 transition-opacity">
                   <div className="text-5xl font-headline">{b.num}</div>
@@ -296,83 +286,16 @@ export default function Home() {
                 <div>
                   <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[9px] tracking-widest uppercase mb-3">Bônus {b.num}</Badge>
                   
-                  {idx === 0 && (
-                    <div className="mb-4">
-                      <Image 
-                        src="https://www.image2url.com/r2/default/images/1781988345139-ee7aff17-23ca-4923-bc05-4f26369ba184.png"
-                        alt="Mão segurando Tabela de Materiais"
-                        width={250}
-                        height={180}
-                        className="w-full h-auto max-w-[200px] mx-auto"
-                        data-ai-hint="hand holding"
-                      />
-                    </div>
-                  )}
-
-                  {idx === 1 && (
-                    <div className="mb-4">
-                      <Image 
-                        src="https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png"
-                        alt="Mão segurando Planilha de Custo"
-                        width={250}
-                        height={180}
-                        className="w-full h-auto max-w-[200px] mx-auto"
-                        data-ai-hint="hand holding"
-                      />
-                    </div>
-                  )}
-
-                  {idx === 2 && (
-                    <div className="mb-4">
-                      <Image 
-                        src="https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png"
-                        alt="Mão segurando Guia Cerca Elétrica"
-                        width={250}
-                        height={180}
-                        className="w-full h-auto max-w-[200px] mx-auto"
-                        data-ai-hint="hand holding"
-                      />
-                    </div>
-                  )}
-
-                  {idx === 3 && (
-                    <div className="mb-4">
-                      <Image 
-                        src="https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png"
-                        alt="Mão segurando Manual de Manutenção"
-                        width={250}
-                        height={180}
-                        className="w-full h-auto max-w-[200px] mx-auto"
-                        data-ai-hint="hand holding"
-                      />
-                    </div>
-                  )}
-
-                  {idx === 4 && (
-                    <div className="mb-4">
-                      <Image 
-                        src="https://www.image2url.com/r2/default/images/1781988843477-dd6afb0b-f1b4-4349-b9d3-4de62682aadc.png"
-                        alt="Mão segurando Guia de Piquetes"
-                        width={250}
-                        height={180}
-                        className="w-full h-auto max-w-[200px] mx-auto"
-                        data-ai-hint="hand holding"
-                      />
-                    </div>
-                  )}
-
-                  {idx === 5 && (
-                    <div className="mb-4">
-                      <Image 
-                        src="https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png"
-                        alt="Mão segurando Checklist de Execução"
-                        width={250}
-                        height={180}
-                        className="w-full h-auto max-w-[200px] mx-auto"
-                        data-ai-hint="hand holding"
-                      />
-                    </div>
-                  )}
+                  <div className="mb-4">
+                    <Image 
+                      src={b.image}
+                      alt={`Mão segurando ${b.title}`}
+                      width={250}
+                      height={180}
+                      className="w-full h-auto max-w-[200px] mx-auto"
+                      data-ai-hint="hand holding"
+                    />
+                  </div>
 
                   <h3 className="text-lg font-bold mb-2">{b.title}</h3>
                   <p className="text-sm text-[#444441] leading-relaxed mb-4">{b.desc}</p>
@@ -407,7 +330,6 @@ export default function Home() {
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Pagamento único · Acesso vitalício</span>
               </div>
               
-              {/* CARD MOCKUP IMAGE - BASIC */}
               <div className="mb-8 w-full">
                 <Image 
                   src="https://www.image2url.com/r2/default/images/1780799719356-ddf824f5-6a51-4069-99c8-65cc23367889.png" 
@@ -444,7 +366,6 @@ export default function Home() {
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Acesso vitalício + Bônus</span>
               </div>
               
-              {/* CARD MOCKUP IMAGE - CLEAN PRO */}
               <div className="mb-8 w-full">
                 <Image 
                   src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
@@ -495,7 +416,7 @@ export default function Home() {
               <h2 className="text-3xl text-[#27500A] mb-2">Ricardo Almeida</h2>
               <div className="text-[#3B6D11] font-bold text-sm mb-6 uppercase tracking-wider">Engenheiro Agrônomo · Especialista em Planejamento</div>
               <p className="text-[#444441] leading-relaxed mb-8">
-                Engenheiro agrônomo with mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
+                Engenheiro agrônomo com mais de 15 anos de experiência em planejamento rural no Brasil. Já visitou mais de 3.000 sítios e chácaras e atendeu pessoalmente mais de 12 mil produtores rurais brasileiros — de norte a sul do país.
               </p>
               <div className="flex flex-wrap gap-8">
                 <div>

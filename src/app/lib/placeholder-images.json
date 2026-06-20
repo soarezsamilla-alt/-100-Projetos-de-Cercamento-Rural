@@ -1,10 +1,11 @@
+
 {
   "placeholderImages": [
     {
       "id": "hero-bg",
       "description": "Fazenda verde com cercas de madeira ao pôr do sol",
       "imageUrl": "https://picsum.photos/seed/agro-farm/1200/800",
-      "imageHint": "rural farm"
+      "imageHint": "rural farm fence"
     },
     {
       "id": "hero-mockup",
@@ -13,22 +14,16 @@
       "imageHint": "product mockup"
     },
     {
-      "id": "basic-mockup",
-      "description": "Mockup dos projetos de cercamento - Plano Básico",
-      "imageUrl": "https://www.image2url.com/r2/default/images/1780799719356-ddf824f5-6a51-4069-99c8-65cc23367889.png",
-      "imageHint": "product mockup"
-    },
-    {
       "id": "project-sample-1",
       "description": "Planta técnica de cercamento para gado",
       "imageUrl": "https://picsum.photos/seed/plan1/600/400",
-      "imageHint": "technical drawing"
+      "imageHint": "technical drawing architecture"
     },
     {
       "id": "creator-avatar",
       "description": "Ricardo Almeida, Engenheiro Agrônomo",
       "imageUrl": "https://picsum.photos/seed/ricardo/200/200",
-      "imageHint": "man farmer"
+      "imageHint": "man farmer architect"
     },
     {
       "id": "bonus-01-hand",
@@ -37,34 +32,64 @@
       "imageHint": "hand holding"
     },
     {
-      "id": "bonus-02-hand",
-      "description": "Mão segurando planilha de custo",
-      "imageUrl": "https://www.image2url.com/r2/default/images/1781988664166-50c7efd5-86a3-4c21-8683-bf005922a026.png",
-      "imageHint": "hand holding"
+      "id": "amostra-01",
+      "description": "Amostra do projeto de cercamento 01",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781989584372-6e814638-793a-423a-9572-3c81fb0c0346.png",
+      "imageHint": "technical plan"
     },
     {
-      "id": "bonus-03-hand",
-      "description": "Mão segurando guia de cerca elétrica",
-      "imageUrl": "https://www.image2url.com/r2/default/images/1781988704762-89d132d0-82c8-4f18-b372-858b43c67b82.png",
-      "imageHint": "hand holding"
+      "id": "amostra-02",
+      "description": "Amostra do projeto de cercamento 02",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781989610736-b5a9da48-5b7a-4bae-ad78-2831faf73e27.png",
+      "imageHint": "technical plan"
     },
     {
-      "id": "bonus-04-hand",
-      "description": "Mão segurando manual de manutenção",
-      "imageUrl": "https://www.image2url.com/r2/default/images/1781988760291-7ecc1303-a605-4016-afc8-8fae587822a3.png",
-      "imageHint": "hand holding"
+      "id": "amostra-03",
+      "description": "Amostra do projeto de cercamento 03",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781989635777-9cb9c43b-cc94-4969-a4d4-613ce972e4e4.png",
+      "imageHint": "technical plan"
     },
     {
-      "id": "bonus-05-hand",
-      "description": "Mão segurando guia de piquetes",
-      "imageUrl": "https://www.image2url.com/r2/default/images/1781988843477-dd6afb0b-f1b4-4349-b9d3-4de62682aadc.png",
-      "imageHint": "hand holding"
+      "id": "amostra-04",
+      "description": "Amostra do projeto de cercamento 04",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781989665146-b1c156da-36fe-43f9-bc31-8d82bee523e4.png",
+      "imageHint": "technical plan"
     },
     {
-      "id": "bonus-06-hand",
-      "description": "Mão segurando checklist de execução",
-      "imageUrl": "https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png",
-      "imageHint": "hand holding"
+      "id": "amostra-05",
+      "description": "Amostra do projeto de cercamento 05",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781989704480-d94802a0-2c5f-4bb0-aadd-d9eaa13a26f1.jpeg",
+      "imageHint": "technical plan"
+    },
+    {
+      "id": "amostra-06",
+      "description": "Amostra do projeto de cercamento 06",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781989730280-bcd413ca-eafd-415b-9643-f60f848b914a.png",
+      "imageHint": "technical plan"
+    },
+    {
+      "id": "amostra-07",
+      "description": "Amostra do projeto de cercamento 07",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781989748882-58f75c02-c482-4a56-959c-0c2d84b91a70.png",
+      "imageHint": "technical plan"
+    },
+    {
+      "id": "amostra-08",
+      "description": "Amostra do projeto de cercamento 08",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781989767772-ace79253-15de-4eae-a866-6679f36381dc.png",
+      "imageHint": "technical plan"
+    },
+    {
+      "id": "amostra-09",
+      "description": "Amostra do projeto de cercamento 09",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781989787723-38bb21f8-c5df-431a-b6a1-5c39d2071fac.png",
+      "imageHint": "technical plan"
+    },
+    {
+      "id": "amostra-10",
+      "description": "Amostra do projeto de cercamento 10",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781989813616-6df0b781-3fb3-4f0f-9a25-bd7bed4624ee.png",
+      "imageHint": "technical plan"
     }
   ]
 }
