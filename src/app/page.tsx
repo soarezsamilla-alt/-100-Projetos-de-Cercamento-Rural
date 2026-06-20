@@ -436,7 +436,14 @@ export default function Home() {
               <div className="flex flex-col items-center mb-4">
                 <div className="w-14 h-14 rounded-full p-1 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] mb-3">
                   <div className="w-full h-full rounded-full bg-[#151814] flex items-center justify-center overflow-hidden border-2 border-[#151814]">
-                    <div className="text-[#CCD62D] font-headline text-xl">RP</div>
+                    <Image 
+                      src="https://www.image2url.com/r2/default/images/1781999496189-698e2233-c3cb-4251-bc67-941ab3b812ce.jpeg"
+                      alt="Rural Planner Avatar"
+                      width={56}
+                      height={56}
+                      className="object-cover"
+                      data-ai-hint="profile avatar"
+                    />
                   </div>
                 </div>
                 <h3 className="text-base font-bold">Rural Planner</h3>

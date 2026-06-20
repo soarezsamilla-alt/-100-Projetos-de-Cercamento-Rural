@@ -90,6 +90,12 @@
       "description": "Amostra do projeto de cercamento 10",
       "imageUrl": "https://www.image2url.com/r2/default/images/1781989813616-6df0b781-3fb3-4f0f-9a25-bd7bed4624ee.png",
       "imageHint": "technical plan"
+    },
+    {
+      "id": "profile-avatar",
+      "description": "Avatar oficial Rural Planner",
+      "imageUrl": "https://www.image2url.com/r2/default/images/1781999496189-698e2233-c3cb-4251-bc67-941ab3b812ce.jpeg",
+      "imageHint": "profile avatar"
     }
   ]
 }
