@@ -52,12 +52,12 @@ export default function Home() {
             A maior biblioteca de projetos de cercamento do Brasil — com +100 plantas profissionais com medidas reais, tipos de arame, postes, porteiras e divisão estratégica.
           </p>
 
-          <div className="mb-12 animate-fade-up [animation-delay:150ms] max-w-4xl mx-auto">
+          <div className="mb-12 animate-fade-up [animation-delay:150ms] max-w-6xl mx-auto">
             <Image 
               src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
               alt="Mockup premium dos projetos de cercamento rural"
-              width={1000}
-              height={600}
+              width={1200}
+              height={720}
               className="w-full h-auto"
               priority
               data-ai-hint="product mockup"
