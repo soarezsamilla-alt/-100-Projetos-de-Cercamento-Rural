@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -451,7 +450,7 @@ export default function Home() {
                 
                 <div className="mt-2 flex flex-col items-center gap-0.5 text-[9px] text-white/70">
                   <p>🚜 Planejamento rural do jeito certo</p>
-                  <p>📐 +100 projetos profissionais de sítios</p>
+                  <p>📐+100 Projetos de Cercamento Rural</p>
                 </div>
               </div>
 
