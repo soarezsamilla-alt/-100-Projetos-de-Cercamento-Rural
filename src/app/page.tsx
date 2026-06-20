@@ -429,55 +429,55 @@ export default function Home() {
             Dicas de planejamento rural, projetos reais e conteúdo exclusivo toda semana. Ficou com dúvida? É só chamar por lá.
           </p>
 
-          <div className="max-w-lg mx-auto relative group">
+          <div className="max-w-sm mx-auto relative group">
             {/* Gradient Border Overlay */}
             <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] rounded-3xl opacity-75 blur-sm group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
             
             <Card className="relative bg-[#151814] border-none rounded-3xl overflow-hidden text-white p-6">
               <div className="flex flex-col items-center mb-6">
-                <div className="w-20 h-20 rounded-full p-1 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] mb-4">
+                <div className="w-16 h-16 rounded-full p-1 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] mb-4">
                   <div className="w-full h-full rounded-full bg-[#151814] flex items-center justify-center overflow-hidden border-2 border-[#151814]">
-                    <div className="text-[#CCD62D] font-headline text-3xl">RP</div>
+                    <div className="text-[#CCD62D] font-headline text-2xl">RP</div>
                   </div>
                 </div>
-                <h3 className="text-xl font-bold">Rural Planner</h3>
-                <p className="text-[#CCD62D] text-sm font-medium">@ruralplanner.oficial</p>
+                <h3 className="text-lg font-bold">Rural Planner</h3>
+                <p className="text-[#CCD62D] text-xs font-medium">@ruralplanner.oficial</p>
                 
-                <div className="mt-3 flex flex-col items-center gap-1 text-[11px] text-white/70">
+                <div className="mt-3 flex flex-col items-center gap-1 text-[10px] text-white/70">
                   <p>🚜 Planejamento rural do jeito certo</p>
                   <p>📐 +100 projetos profissionais de sítios</p>
                 </div>
               </div>
 
-              <div className="grid grid-cols-3 gap-1 mb-6 border-t border-b border-white/10 py-4">
+              <div className="grid grid-cols-3 gap-1 mb-6 border-t border-b border-white/10 py-3">
                 <div className="text-center">
-                  <div className="text-base font-bold text-[#CCD62D]">+100</div>
-                  <div className="text-[9px] uppercase tracking-widest text-white/40">Projetos</div>
+                  <div className="text-sm font-bold text-[#CCD62D]">+100</div>
+                  <div className="text-[8px] uppercase tracking-widest text-white/40">Projetos</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-base font-bold text-[#CCD62D]">12 mil</div>
-                  <div className="text-[9px] uppercase tracking-widest text-white/40">Produtores</div>
+                  <div className="text-sm font-bold text-[#CCD62D]">12 mil</div>
+                  <div className="text-[8px] uppercase tracking-widest text-white/40">Produtores</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-base font-bold text-[#CCD62D]">15+</div>
-                  <div className="text-[9px] uppercase tracking-widest text-white/40">Anos Exp.</div>
+                  <div className="text-sm font-bold text-[#CCD62D]">15+</div>
+                  <div className="text-[8px] uppercase tracking-widest text-white/40">Anos Exp.</div>
                 </div>
               </div>
 
-              <div className="grid grid-cols-3 gap-2 mb-6">
+              <div className="grid grid-cols-3 gap-1 mb-6">
                 {[1, 2, 3].map((i) => (
                   <div key={i} className="aspect-square bg-white/5 rounded-lg flex items-center justify-center overflow-hidden">
-                     {i === 1 && <Sprout className="h-5 w-5 text-[#CCD62D]/40" />}
-                     {i === 2 && <DraftingCompass className="h-5 w-5 text-[#CCD62D]/40" />}
-                     {i === 3 && <Beef className="h-5 w-5 text-[#CCD62D]/40" />}
+                     {i === 1 && <Sprout className="h-4 w-4 text-[#CCD62D]/40" />}
+                     {i === 2 && <DraftingCompass className="h-4 w-4 text-[#CCD62D]/40" />}
+                     {i === 3 && <Beef className="h-4 w-4 text-[#CCD62D]/40" />}
                   </div>
                 ))}
               </div>
 
-              <Button className="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:opacity-90 font-bold py-5 rounded-xl h-auto animate-pulse-button text-sm">
-                 <Instagram className="mr-2 h-4 w-4" /> VER @RURALPLANNER.OFICIAL NO INSTAGRAM
+              <Button className="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:opacity-90 font-bold py-4 rounded-xl h-auto animate-pulse-button text-[12px]">
+                 <Instagram className="mr-2 h-3 w-3" /> VER @RURALPLANNER.OFICIAL
               </Button>
-              <p className="mt-4 text-[9px] text-white/30 italic">Ficou com dúvida? Fala com a gente direto no perfil!</p>
+              <p className="mt-4 text-[8px] text-white/30 italic">Ficou com dúvida? Fala com a gente direto no perfil!</p>
             </Card>
           </div>
 
@@ -490,49 +490,49 @@ export default function Home() {
       {/* DELIVERY SECTION */}
       <section className="py-24 bg-[#0a1405]">
         <div className="container mx-auto px-4">
-          <div className="max-w-2xl mx-auto bg-black/40 border border-[#CCD62D]/30 rounded-3xl p-8 md:p-12 relative overflow-hidden">
+          <div className="max-w-lg mx-auto bg-black/40 border border-[#CCD62D]/30 rounded-3xl p-8 relative overflow-hidden">
              {/* Background Download Icon Watermark */}
-             <Download className="absolute top-1/2 -right-10 -translate-y-1/2 h-64 w-64 text-[#CCD62D]/5 -rotate-12 pointer-events-none" />
+             <Download className="absolute top-1/2 -right-10 -translate-y-1/2 h-48 w-48 text-[#CCD62D]/5 -rotate-12 pointer-events-none" />
 
              <div className="relative z-10">
-                <Badge className="bg-[#CCD62D] text-[#1a3d08] mb-8 px-4 py-1 text-[10px] font-bold tracking-[0.2em] uppercase rounded-sm">
+                <Badge className="bg-[#CCD62D] text-[#1a3d08] mb-6 px-3 py-0.5 text-[9px] font-bold tracking-[0.2em] uppercase rounded-sm">
                   ENTREGA IMEDIATA
                 </Badge>
                 
-                <h2 className="text-4xl md:text-5xl text-white mb-8 font-headline leading-tight">
+                <h2 className="text-3xl text-white mb-6 font-headline leading-tight">
                   Como Você <span className="text-[#CCD62D]">Recebe o Material</span>
                 </h2>
 
-                <div className="flex gap-4 mb-12">
-                  <div className="w-12 h-12 rounded-full border border-[#CCD62D]/30 flex items-center justify-center text-[#CCD62D]">
-                    <Mail className="h-5 w-5" />
+                <div className="flex gap-3 mb-8">
+                  <div className="w-10 h-10 rounded-full border border-[#CCD62D]/30 flex items-center justify-center text-[#CCD62D]">
+                    <Mail className="h-4 w-4" />
                   </div>
-                  <div className="w-12 h-12 rounded-full border border-[#CCD62D]/30 flex items-center justify-center text-[#CCD62D]">
-                    <MessageSquare className="h-5 w-5" />
+                  <div className="w-10 h-10 rounded-full border border-[#CCD62D]/30 flex items-center justify-center text-[#CCD62D]">
+                    <MessageSquare className="h-4 w-4" />
                   </div>
                 </div>
 
-                <div className="space-y-8">
+                <div className="space-y-6">
                   {[
                     { title: "PAGAMENTO CONFIRMADO", desc: "Acesso liberado segundos após a confirmação." },
                     { title: "E-MAIL E WHATSAPP", desc: "Enviados automaticamente no seu e-mail e whatsapp para você." },
                     { title: "ACESSO VITALÍCIO", desc: "Assista e baixe os projetos quando e onde quiser." },
                     { title: "SUPORTE VIP", desc: "Canal exclusivo para tirar suas dúvidas." }
                   ].map((step, idx) => (
-                    <div key={idx} className="flex gap-6 items-start group">
-                      <div className="w-8 h-8 rounded-full bg-[#CCD62D] text-[#1a3d08] flex items-center justify-center shrink-0 font-bold text-sm">
+                    <div key={idx} className="flex gap-4 items-start group">
+                      <div className="w-6 h-6 rounded-full bg-[#CCD62D] text-[#1a3d08] flex items-center justify-center shrink-0 font-bold text-xs">
                         {idx + 1}
                       </div>
                       <div>
-                        <h3 className="text-[#CCD62D] font-bold text-sm mb-1 uppercase tracking-wider">{step.title}</h3>
-                        <p className="text-white/60 text-sm leading-relaxed">{step.desc}</p>
+                        <h3 className="text-[#CCD62D] font-bold text-xs mb-1 uppercase tracking-wider">{step.title}</h3>
+                        <p className="text-white/60 text-xs leading-relaxed">{step.desc}</p>
                       </div>
                     </div>
                   ))}
                 </div>
 
-                <div className="mt-16 pt-8 border-t border-white/10 flex items-center gap-2 text-[10px] font-bold text-white/30 uppercase tracking-[0.2em]">
-                   <ShieldCheck className="h-4 w-4 text-[#CCD62D]" /> SISTEMA DE ENTREGA 100% SEGURO
+                <div className="mt-12 pt-6 border-t border-white/10 flex items-center gap-2 text-[9px] font-bold text-white/30 uppercase tracking-[0.2em]">
+                   <ShieldCheck className="h-3 w-3 text-[#CCD62D]" /> SISTEMA DE ENTREGA 100% SEGURO
                 </div>
              </div>
           </div>
