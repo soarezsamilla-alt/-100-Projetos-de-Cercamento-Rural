@@ -489,7 +489,7 @@ export default function Home() {
             </ul>
 
             <div className="space-y-4">
-              <Button asChild className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-2xl h-16 shadow-xl border-none">
+              <Button asChild className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-2xl h-14 shadow-xl border-none">
                 <a href="https://pay.wiapy.com/v-aRN4q-Y9D" target="_blank" rel="noopener noreferrer">
                   Sim! Eu quero o Plano Pro <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
