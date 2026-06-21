@@ -165,8 +165,8 @@ export default function Home() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="flex -left-4 md:-left-12 h-8 w-8 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
-            <CarouselNext className="flex -right-4 md:-right-12 h-8 w-8 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
+            <CarouselPrevious className="flex left-2 md:left-4 h-8 w-8 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
+            <CarouselNext className="flex right-2 md:right-4 h-8 w-8 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
           </Carousel>
           
           <div className="mt-16 p-6 bg-[#EAF3DE] border border-[#C0DD97] rounded-xl max-w-2xl mx-auto">
