@@ -70,7 +70,7 @@ export default function Home() {
       {/* HERO */}
       <section className="relative bg-[#1a3d08] py-20 md:py-32 overflow-hidden hero-pattern">
         <div className="container mx-auto px-4 relative z-10 text-center">
-          <Badge className="bg-primary/20 text-[#C0DD97] border-[#639922]/50 mb-6 px-3 py-0.5 text-xs font-bold tracking-[0.2em] uppercase rounded-full">
+          <Badge className="relative overflow-hidden bg-primary/20 text-[#C0DD97] border-[#639922]/50 mb-6 px-3 py-0.5 text-xs font-bold tracking-[0.2em] uppercase rounded-full after:content-[''] after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-gradient-to-r after:from-transparent after:via-white/20 after:to-transparent after:animate-shimmer">
             Edição Premium 2026
           </Badge>
           <h1 className="text-white text-[38px] md:text-[38px] mb-6 max-w-5xl mx-auto animate-fade-up leading-tight">
@@ -236,7 +236,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <span className="text-xs font-bold tracking-[0.2em] text-[#CCD62D] uppercase block mb-4">Números que provam</span>
             <h2 className="text-3xl md:text-5xl text-white mb-4">Projetos Altamente Dimensionados, Não Ideias Vagas</h2>
-            <p className="text-[#C0DD97]/70 text-lg max-w-2xl mx-auto font-body">Cada projeto foi desenhado com medidas reais em metros.</p>
+            <p className="text-[#C0DD97]/70 text-lg max-w-2xl mx-auto font-body">Cada projeto foi desenhado with medidas reais em metros.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-1 bg-white/10 rounded-2xl overflow-hidden">
             {[
@@ -489,7 +489,7 @@ export default function Home() {
               
               <a 
                 href="https://pay.wiapy.com/5Y96ViYCPmn"
-                className="w-full block text-center text-xs text-white uppercase tracking-widest font-bold font-body transition-colors"
+                className="w-full block text-center text-[10px] text-[#C0DD97]/50 hover:text-white uppercase tracking-widest font-bold font-body transition-colors"
               >
                 Não, obrigado. Quero continuar com o Básico.
               </a>
@@ -637,7 +637,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed font-body">
-              Se em até 7 dias você achar que não vale o investmento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>

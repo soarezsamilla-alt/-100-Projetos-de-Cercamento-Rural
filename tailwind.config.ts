@@ -99,6 +99,10 @@ export default {
         'float': {
           '0%, 100%': { transform: 'translateY(0)' },
           '50%': { transform: 'translateY(-20px)' },
+        },
+        'shimmer': {
+          '0%': { transform: 'translateX(-100%)' },
+          '100%': { transform: 'translateX(100%)' }
         }
       },
       animation: {
@@ -107,6 +111,7 @@ export default {
         'fade-up': 'fade-up 0.6s ease-out forwards',
         'pulse-button': 'pulse-button 2s ease-in-out infinite',
         'float': 'float 6s ease-in-out infinite',
+        'shimmer': 'shimmer 3s infinite',
       },
     },
   },
