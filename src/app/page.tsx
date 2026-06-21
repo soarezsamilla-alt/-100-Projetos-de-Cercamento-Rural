@@ -1,5 +1,7 @@
+
 "use client";
 
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -22,13 +24,37 @@ import {
   Ruler,
   DraftingCompass,
   Instagram,
-  Mail
+  Mail,
+  Clock,
+  ArrowRight
 } from "lucide-react";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import Autoplay from "embla-carousel-autoplay";
 import Image from "next/image";
 
 export default function Home() {
+  const [isUpsellOpen, setIsUpsellOpen] = useState(false);
+  const [timeLeft, setTimeLeft] = useState(600); // 10 minutes in seconds
+
+  useEffect(() => {
+    if (!isUpsellOpen) return;
+    
+    if (timeLeft <= 0) return;
+
+    const timer = setInterval(() => {
+      setTimeLeft((prev) => prev - 1);
+    }, 1000);
+
+    return () => clearInterval(timer);
+  }, [isUpsellOpen, timeLeft]);
+
+  const formatTime = (seconds: number) => {
+    const mins = Math.floor(seconds / 60);
+    const secs = seconds % 60;
+    return `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+  };
+
   const sampleImages = [
     "https://www.image2url.com/r2/default/images/1781989584372-6e814638-793a-423a-9572-3c81fb0c0346.png",
     "https://www.image2url.com/r2/default/images/1781989610736-b5a9da48-5b7a-4bae-ad78-2831faf73e27.png",
@@ -74,10 +100,10 @@ export default function Home() {
           </div>
 
           <div className="flex flex-col items-center gap-4 animate-fade-up [animation-delay:200ms]">
-            <Button size="lg" asChild className="bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-2xl h-16 px-12 rounded-lg shadow-xl shadow-black/20 animate-pulse-button">
+            <Button size="lg" asChild className="bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-2xl h-16 px-12 rounded-lg shadow-xl shadow-black/20 animate-pulse-button border-none">
               <a href="#pricing">Quero Meu Projeto por R$ 9,90</a>
             </Button>
-            <p className="text-[#C0DD97]/60 text-sm flex items-center gap-2">
+            <p className="text-[#C0DD97]/60 text-sm flex items-center gap-2 font-body">
               < Star className="h-4 w-4 fill-[#CCD62D] text-[#CCD62D]" /> Acesso imediato · 7 dias de garantia
             </p>
           </div>
@@ -90,7 +116,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <span className="text-xs font-bold tracking-[0.2em] text-[#3B6D11] uppercase block mb-4">Por que sua terra produz menos do que poderia</span>
             <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">Sem Cercamento Correto, Você Está Perdendo Dinheiro Todo Dia</h2>
-            <p className="text-[#444441] text-lg max-w-2xl mx-auto">A maioria dos pequenos produtores cerca no olho — e paga caro por isso.</p>
+            <p className="text-[#444441] text-lg max-w-2xl mx-auto font-body">A maioria dos pequenos produtores cerca no olho — e paga caro por isso.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
@@ -104,8 +130,8 @@ export default function Home() {
                   <div className="w-14 h-14 bg-[#FCEBEB] rounded-xl flex items-center justify-center mx-auto mb-6">
                     {p.icon}
                   </div>
-                  <h3 className="text-lg font-bold mb-3">{p.title}</h3>
-                  <p className="text-sm text-[#444441] leading-relaxed">{p.desc}</p>
+                  <h3 className="text-lg font-bold mb-3 font-body">{p.title}</h3>
+                  <p className="text-sm text-[#444441] leading-relaxed font-body">{p.desc}</p>
                 </CardContent>
               </Card>
             ))}
@@ -118,7 +144,7 @@ export default function Home() {
         <div className="container mx-auto px-4 text-center mb-12">
           <span className="text-xs font-bold tracking-[0.2em] text-[#3B6D11] uppercase block mb-4">Um pouco do material que você vai receber</span>
           <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">Veja Exemplos Reais das Páginas do Projeto</h2>
-          <p className="text-[#444441] text-lg max-w-2xl mx-auto mb-16">Padrão editorial profissional — medidas visíveis, zonas identificadas e especificação de material.</p>
+          <p className="text-[#444441] text-lg max-w-2xl mx-auto mb-16 font-body">Padrão editorial profissional — medidas visíveis, zonas identificadas e especificação de material.</p>
 
           <Carousel 
             plugins={[Autoplay({ delay: 3000, stopOnInteraction: false })]}
@@ -146,7 +172,7 @@ export default function Home() {
           </Carousel>
           
           <div className="mt-16 p-6 bg-[#EAF3DE] border border-[#C0DD97] rounded-xl max-w-2xl mx-auto">
-            <p className="text-[#27500A] text-sm">
+            <p className="text-[#27500A] text-sm font-body">
               <strong>Observação importante:</strong> Todos os +100 projetos seguem este padrão editorial premium with medidas em metros e especificação completa de material.
             </p>
           </div>
@@ -174,7 +200,7 @@ export default function Home() {
                     "Cultura invadida por animal",
                     "Terra dividida de forma ineficiente"
                   ].map((item, idx) => (
-                    <li key={idx} className="flex gap-3 text-sm text-[#444441]">
+                    <li key={idx} className="flex gap-3 text-sm text-[#444441] font-body">
                       <span className="w-5 h-5 rounded-full bg-[#F7C1C1] text-[#A32D2D] flex items-center justify-center shrink-0"><X className="h-3 w-3" /></span>
                       {item}
                     </li>
@@ -195,7 +221,7 @@ export default function Home() {
                     "Zonas produtivas separadas e protegidas",
                     "Terra trabalhando no potencial máximo"
                   ].map((item, idx) => (
-                    <li key={idx} className="flex gap-3 text-sm text-[#444441]">
+                    <li key={idx} className="flex gap-3 text-sm text-[#444441] font-body">
                       <span className="w-5 h-5 rounded-full bg-[#C0DD97] text-[#27500A] flex items-center justify-center shrink-0"><Check className="h-3 w-3" /></span>
                       {item}
                     </li>
@@ -213,7 +239,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <span className="text-xs font-bold tracking-[0.2em] text-[#CCD62D] uppercase block mb-4">Números que provam</span>
             <h2 className="text-3xl md:text-5xl text-white mb-4">Projetos Altamente Dimensionados, Não Ideias Vagas</h2>
-            <p className="text-[#C0DD97]/70 text-lg max-w-2xl mx-auto">Cada projeto foi desenhado com medidas reais em metros.</p>
+            <p className="text-[#C0DD97]/70 text-lg max-w-2xl mx-auto font-body">Cada projeto foi desenhado com medidas reais em metros.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-1 bg-white/10 rounded-2xl overflow-hidden">
             {[
@@ -228,7 +254,7 @@ export default function Home() {
             ].map((s, idx) => (
               <div key={idx} className="bg-white/5 p-8 text-center">
                 <div className="text-[#CCD62D] text-4xl md:text-5xl font-headline mb-2">{s.num}</div>
-                <div className="text-[#C0DD97]/70 text-[10px] md:text-xs font-bold uppercase tracking-widest">{s.label}</div>
+                <div className="text-[#C0DD97]/70 text-[10px] md:text-xs font-bold uppercase tracking-widest font-body">{s.label}</div>
               </div>
             ))}
           </div>
@@ -241,7 +267,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <span className="text-xs font-bold tracking-[0.2em] text-[#3B6D11] uppercase block mb-4">O que você vai receber hoje</span>
             <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">+100 Projetos Organizados Para Você Encontrar o Seu</h2>
-            <p className="text-[#444441] text-lg max-w-2xl mx-auto">Seja qual for o seu tamanho de terra, tem projeto para você.</p>
+            <p className="text-[#444441] text-lg max-w-2xl mx-auto font-body">Seja qual for o seu tamanho de terra, tem projeto para você.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
             {[
@@ -254,18 +280,18 @@ export default function Home() {
                 <div className="flex gap-6 items-start">
                   <div className="text-[#CCD62D] text-5xl font-headline">{c.num}</div>
                   <div>
-                    <h3 className="text-lg font-bold mb-2">{c.title}</h3>
-                    <p className="text-sm text-[#444441] leading-relaxed">{c.desc}</p>
+                    <h3 className="text-lg font-bold mb-2 font-body">{c.title}</h3>
+                    <p className="text-sm text-[#444441] leading-relaxed font-body">{c.desc}</p>
                   </div>
                 </div>
               </Card>
             ))}
           </div>
           <div className="mt-16 text-center">
-            <Button size="lg" asChild className="bg-[#3B6D11] text-white hover:bg-[#27500A] font-headline text-2xl h-16 px-12 rounded-lg animate-pulse-button">
+            <Button size="lg" asChild className="bg-[#3B6D11] text-white hover:bg-[#27500A] font-headline text-2xl h-16 px-12 rounded-lg animate-pulse-button border-none">
               <a href="#pricing">Quero Meu Projeto por R$ 9,90</a>
             </Button>
-            <p className="mt-4 text-xs text-[#444441] font-semibold uppercase tracking-widest">Acesso vitalício · Download imediato</p>
+            <p className="mt-4 text-xs text-[#444441] font-semibold uppercase tracking-widest font-body">Acesso vitalício · Download imediato</p>
           </div>
         </div>
       </section>
@@ -295,7 +321,7 @@ export default function Home() {
                 </div>
                 
                 <div>
-                  <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[10px] tracking-widest uppercase mb-4">Bônus {b.num}</Badge>
+                  <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[10px] tracking-widest uppercase mb-4 font-body">Bônus {b.num}</Badge>
                   
                   <div className="mb-6 animate-float">
                     <Image 
@@ -308,11 +334,11 @@ export default function Home() {
                     />
                   </div>
 
-                  <h3 className="text-xl font-bold mb-3">{b.title}</h3>
-                  <p className="text-sm text-[#444441] leading-relaxed mb-4">{b.desc}</p>
+                  <h3 className="text-xl font-bold mb-3 font-body">{b.title}</h3>
+                  <p className="text-sm text-[#444441] leading-relaxed mb-4 font-body">{b.desc}</p>
                 </div>
                 
-                <div className="text-xs font-semibold mt-auto border-t pt-4">
+                <div className="text-xs font-semibold mt-auto border-t pt-4 font-body">
                   <span className="text-[#444441]/50 line-through mr-2">{b.price}</span>
                   <span className="text-[#3B6D11] uppercase tracking-widest font-bold">Grátis</span>
                 </div>
@@ -328,17 +354,17 @@ export default function Home() {
           <div className="text-center mb-16">
             <span className="text-xs font-bold tracking-[0.2em] text-[#CCD62D] uppercase block mb-4">Garanta agora com preço especial</span>
             <h2 className="text-3xl md:text-5xl text-white mb-4">Escolha Seu Plano</h2>
-            <p className="text-[#C0DD97]/70 text-lg max-w-2xl mx-auto">Ambas as opções incluem acesso vitalício e 7 dias de garantia total.</p>
+            <p className="text-[#C0DD97]/70 text-lg max-w-2xl mx-auto font-body">Ambas as opções incluem acesso vitalício e 7 dias de garantia total.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* PLANO BÁSICO */}
             <Card className="bg-white/5 border-white/10 text-white p-6 flex flex-col items-center">
               <h3 className="text-3xl font-headline mb-1 text-center">Básico</h3>
-              <p className="text-sm text-[#C0DD97]/60 mb-4 text-center">Tudo que você precisa para cercar certo.</p>
+              <p className="text-sm text-[#C0DD97]/60 mb-4 text-center font-body">Tudo que você precisa para cercar certo.</p>
               <div className="mb-4 text-center">
-                <span className="text-xs text-white/30 line-through block mb-0.5">De R$ 97,00 por</span>
+                <span className="text-xs text-white/30 line-through block mb-0.5 font-body">De R$ 97,00 por</span>
                 <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-1">R$9,90</div>
-                <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Pagamento único · Acesso vitalício</span>
+                <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block font-body">Pagamento único · Acesso vitalício</span>
               </div>
               
               <div className="mb-4 w-full animate-float">
@@ -354,24 +380,28 @@ export default function Home() {
 
               <ul className="space-y-1.5 mb-6 w-full">
                 {["+100 projetos completos", "Acesso imediato", "Garantia de 7 dias", "Atualizações gratuitas"].map((f, i) => (
-                  <li key={i} className="flex gap-3 text-sm text-[#C0DD97]/80 italic">
+                  <li key={i} className="flex gap-3 text-sm text-[#C0DD97]/80 italic font-body">
                     <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> {f}
                   </li>
                 ))}
               </ul>
-              <Button variant="outline" className="w-full bg-white/10 border-white/20 hover:bg-white/20 text-white font-headline text-xl h-14 animate-pulse-button">
+              <Button 
+                onClick={() => setIsUpsellOpen(true)}
+                variant="outline" 
+                className="w-full bg-white/10 border-white/20 hover:bg-white/20 text-white font-headline text-xl h-14 animate-pulse-button border-none"
+              >
                 Garantir Básico
               </Button>
             </Card>
 
             {/* PLANO PRO */}
             <Card className="bg-[#639922]/15 border-[#CCD62D] text-white p-6 relative flex flex-col items-center">
-              <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#CCD62D] text-[#1a3d08] px-4 py-1 text-[10px] font-bold tracking-widest uppercase rounded-md shadow-lg">
+              <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#CCD62D] text-[#1a3d08] px-4 py-1 text-[10px] font-bold tracking-widest uppercase rounded-md shadow-lg font-body">
                 ★ Mais Escolhido ★
               </div>
               <h3 className="text-3xl font-headline mb-1 text-center">Pro</h3>
-              <p className="text-sm text-[#C0DD97]/60 mb-4 text-center">Material completo + 6 bônus exclusivos.</p>
-              <div className="mb-4 text-center">
+              <p className="text-sm text-[#C0DD97]/60 mb-4 text-center font-body">Material completo + 6 bônus exclusivos.</p>
+              <div className="mb-4 text-center font-body">
                 <span className="text-xs text-white/30 line-through block mb-0.5">De R$ 197,00 por</span>
                 <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-1">R$27,90</div>
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Acesso vitalício + Bônus</span>
@@ -388,7 +418,7 @@ export default function Home() {
                 />
               </div>
 
-              <ul className="space-y-1.5 mb-6 w-full">
+              <ul className="space-y-1.5 mb-6 w-full font-body">
                 <li className="flex gap-3 text-sm text-[#C0DD97]/80 font-bold">
                   <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> Tudo do Plano Básico
                 </li>
@@ -403,30 +433,89 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Button asChild className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-xl h-14 shadow-lg animate-pulse-button">
+              <Button asChild className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-xl h-14 shadow-lg animate-pulse-button border-none">
                 <a href="https://pay.wiapy.com/v-aRN4q-Y9D" target="_blank" rel="noopener noreferrer">
                   Quero o Plano Pro
                 </a>
               </Button>
-              <p className="mt-4 text-xs text-[#CCD62D] font-bold animate-pulse text-center uppercase tracking-tighter">
+              <p className="mt-4 text-xs text-[#CCD62D] font-bold animate-pulse text-center uppercase tracking-tighter font-body">
                 Você NÃO vai encontrar esse preço depois.
               </p>
             </Card>
           </div>
-          <p className="text-center mt-12 text-sm text-[#C0DD97]/40 tracking-wider">🔒 Pagamento 100% seguro &nbsp;⚡ Acesso imediato</p>
+          <p className="text-center mt-12 text-sm text-[#C0DD97]/40 tracking-wider font-body">🔒 Pagamento 100% seguro &nbsp;⚡ Acesso imediato</p>
         </div>
       </section>
+
+      {/* UPSELL MODAL */}
+      <Dialog open={isUpsellOpen} onOpenChange={setIsUpsellOpen}>
+        <DialogContent className="sm:max-w-[425px] bg-[#1a3d08] text-white border-[#CCD62D] p-0 overflow-hidden">
+          <div className="bg-[#CCD62D] text-[#1a3d08] py-3 text-center text-xs font-bold tracking-[0.2em] uppercase">
+             ★ Oferta de Upgrade Única ★
+          </div>
+          
+          <div className="p-8">
+            <div className="flex justify-between items-center mb-6">
+              <div className="flex items-center gap-2 text-[#CCD62D]">
+                <Clock className="h-4 w-4 animate-pulse" />
+                <span className="font-headline text-2xl tracking-widest">{formatTime(timeLeft)}</span>
+              </div>
+              <Badge variant="outline" className="border-[#CCD62D] text-[#CCD62D] font-body text-[10px] uppercase font-bold tracking-widest">
+                Expira em Breve
+              </Badge>
+            </div>
+
+            <DialogHeader className="mb-6">
+              <DialogTitle className="text-3xl font-headline text-white leading-tight">
+                Leve o <span className="text-[#CCD62D]">Plano Pro</span> por apenas <span className="text-[#CCD62D]">R$ 19,90</span>
+              </DialogTitle>
+              <DialogDescription className="text-[#C0DD97]/80 text-sm font-body">
+                Por que escolher o Pro? É a opção mais completa para sua terra:
+              </DialogDescription>
+            </DialogHeader>
+
+            <ul className="space-y-3 mb-8">
+              {[
+                "Todos os 6 Bônus Exclusivos inclusos",
+                "Suporte VIP prioritário via WhatsApp",
+                "Acesso a novos projetos antes de todos",
+                "Economia real de tempo e materiais"
+              ].map((item, idx) => (
+                <li key={idx} className="flex gap-3 text-sm font-body">
+                  <Check className="h-5 w-5 text-[#CCD62D] shrink-0" />
+                  <span className="text-white/90">{item}</span>
+                </li>
+              ))}
+            </ul>
+
+            <div className="space-y-4">
+              <Button asChild className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-2xl h-16 shadow-xl border-none">
+                <a href="https://pay.wiapy.com/v-aRN4q-Y9D" target="_blank" rel="noopener noreferrer">
+                  Sim! Eu quero o Plano Pro <ArrowRight className="ml-2 h-5 w-5" />
+                </a>
+              </Button>
+              
+              <button 
+                onClick={() => setIsUpsellOpen(false)}
+                className="w-full text-center text-[10px] text-[#C0DD97]/50 hover:text-white uppercase tracking-widest font-bold font-body transition-colors"
+              >
+                Não, obrigado. Quero continuar com o Básico.
+              </button>
+            </div>
+          </div>
+        </DialogContent>
+      </Dialog>
 
       {/* INSTAGRAM SECTION */}
       <section className="pt-16 pb-6 bg-[#0a1405] text-white overflow-hidden">
         <div className="container mx-auto px-4 text-center">
-          <Badge className="bg-[#CCD62D]/10 text-[#CCD62D] border-[#CCD62D]/20 mb-4 px-3 py-0.5 text-[10px] font-bold tracking-[0.2em] uppercase rounded-full">
+          <Badge className="bg-[#CCD62D]/10 text-[#CCD62D] border-[#CCD62D]/20 mb-4 px-3 py-0.5 text-[10px] font-bold tracking-[0.2em] uppercase rounded-full font-body">
             📱 Acompanhe de perto
           </Badge>
           <h2 className="text-3xl md:text-5xl mb-4 font-headline leading-tight">
             Nos siga no Instagram e veja o <span className="text-[#CCD62D]">Rural Planner em ação</span>
           </h2>
-          <p className="text-white/60 text-base max-w-2xl mx-auto mb-10 italic">
+          <p className="text-white/60 text-base max-w-2xl mx-auto mb-10 italic font-body">
             Dicas de planejamento rural, projetos reais e conteúdo exclusivo toda semana. Ficou com dúvida? É só chamar por lá.
           </p>
 
@@ -447,25 +536,25 @@ export default function Home() {
                     />
                   </div>
                 </div>
-                <h3 className="text-base font-bold">Rural Planner</h3>
-                <p className="text-[#CCD62D] text-[10px] font-medium">@ruralplanner.oficial</p>
+                <h3 className="text-base font-bold font-body">Rural Planner</h3>
+                <p className="text-[#CCD62D] text-[10px] font-medium font-body">@ruralplanner.oficial</p>
                 
-                <div className="mt-2 flex flex-col items-center gap-0.5 text-[9px] text-white/70">
+                <div className="mt-2 flex flex-col items-center gap-0.5 text-[9px] text-white/70 font-body">
                   <p>🚜 Planejamento rural do jeito certo</p>
                   <p>📐+100 Projetos de Cercamento Rural</p>
                 </div>
               </div>
 
               <div className="grid grid-cols-3 gap-1 mb-4 border-t border-b border-white/10 py-2">
-                <div className="text-center">
+                <div className="text-center font-body">
                   <div className="text-xs font-bold text-[#CCD62D]">+100</div>
                   <div className="text-[7px] uppercase tracking-widest text-white/40">Projetos</div>
                 </div>
-                <div className="text-center">
+                <div className="text-center font-body">
                   <div className="text-xs font-bold text-[#CCD62D]">12 mil</div>
                   <div className="text-[7px] uppercase tracking-widest text-white/40">Produtores</div>
                 </div>
-                <div className="text-center">
+                <div className="text-center font-body">
                   <div className="text-xs font-bold text-[#CCD62D]">15+</div>
                   <div className="text-[7px] uppercase tracking-widest text-white/40">Anos Exp.</div>
                 </div>
@@ -481,16 +570,16 @@ export default function Home() {
                 ))}
               </div>
 
-              <Button asChild className="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:opacity-90 font-bold py-3 rounded-xl h-auto animate-pulse-button text-[11px]">
+              <Button asChild className="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white hover:opacity-90 font-bold py-3 rounded-xl h-auto animate-pulse-button text-[11px] border-none font-body">
                  <a href="https://www.instagram.com/ruralplanner.oficial?igsh=MWgyMGVhY29rczRzZg%3D%3D&utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term=" target="_blank" rel="noopener noreferrer">
                    <Instagram className="mr-2 h-3 w-3" /> VER @RURALPLANNER.OFICIAL
                  </a>
               </Button>
-              <p className="mt-3 text-[7px] text-white/30 italic">Ficou com dúvida? Fala com a gente direto no perfil!</p>
+              <p className="mt-3 text-[7px] text-white/30 italic font-body">Ficou com dúvida? Fala com a gente direto no perfil!</p>
             </Card>
           </div>
 
-          <div className="mt-12 text-[9px] md:text-[10px] font-bold tracking-[0.3em] text-[#CCD62D]/40 uppercase">
+          <div className="mt-12 text-[9px] md:text-[10px] font-bold tracking-[0.3em] text-[#CCD62D]/40 uppercase font-body">
             CONTEÚDO NOVO TODA SEMANA - DICAS REAIS DE PLANEJAMENTO RURAL - SEM ENROLAÇÃO
           </div>
         </div>
@@ -503,7 +592,7 @@ export default function Home() {
              <Download className="absolute top-1/2 -right-10 -translate-y-1/2 h-40 w-40 text-[#CCD62D]/5 -rotate-12 pointer-events-none" />
 
              <div className="relative z-10">
-                <Badge className="bg-[#CCD62D] text-[#1a3d08] mb-4 px-2 py-0.5 text-[8px] font-bold tracking-[0.2em] uppercase rounded-sm">
+                <Badge className="bg-[#CCD62D] text-[#1a3d08] mb-4 px-2 py-0.5 text-[8px] font-bold tracking-[0.2em] uppercase rounded-sm font-body border-none">
                   ENTREGA IMEDIATA
                 </Badge>
                 
@@ -527,7 +616,7 @@ export default function Home() {
                     { title: "ACESSO VITALÍCIO", desc: "Assista e baixe os projetos quando e onde quiser." },
                     { title: "SUPORTE VIP", desc: "Canal exclusivo para tirar suas dúvidas." }
                   ].map((step, idx) => (
-                    <div key={idx} className="flex gap-3 items-start group">
+                    <div key={idx} className="flex gap-3 items-start group font-body">
                       <div className="w-5 h-5 rounded-full bg-[#CCD62D] text-[#1a3d08] flex items-center justify-center shrink-0 font-bold text-[10px]">
                         {idx + 1}
                       </div>
@@ -539,7 +628,7 @@ export default function Home() {
                   ))}
                 </div>
 
-                <div className="mt-8 pt-4 border-t border-white/10 flex items-center gap-2 text-[8px] font-bold text-white/30 uppercase tracking-[0.2em]">
+                <div className="mt-8 pt-4 border-t border-white/10 flex items-center gap-2 text-[8px] font-bold text-white/30 uppercase tracking-[0.2em] font-body">
                    <ShieldCheck className="h-2 w-2 text-[#CCD62D]" /> SISTEMA DE ENTREGA 100% SEGURO
                 </div>
              </div>
@@ -555,7 +644,7 @@ export default function Home() {
               <div className="text-[#27500A] font-headline text-lg leading-none">7<br/>DIAS</div>
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
-            <p className="text-[#444441] leading-relaxed">
+            <p className="text-[#444441] leading-relaxed font-body">
               Se em até 7 dias você achar que não vale o investmento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
@@ -578,8 +667,8 @@ export default function Home() {
               { q: "Já tenho o Pack de Sítios Produtivos. Vale comprar esse?", a: "Com certeza — os dois se complementam. O Pack de Sítios diz ONDE cada zona fica. Os Projetos de Cercamento dizem COMO delimitar cada uma dessas zonas." }
             ].map((faq, i) => (
               <AccordionItem key={i} value={`item-${i}`} className="bg-white border mb-2 rounded-lg px-6">
-                <AccordionTrigger className="text-left font-bold py-6 hover:no-underline">{faq.q}</AccordionTrigger>
-                <AccordionContent className="pb-6 text-[#444441] leading-relaxed">{faq.a}</AccordionContent>
+                <AccordionTrigger className="text-left font-bold py-6 hover:no-underline font-body">{faq.q}</AccordionTrigger>
+                <AccordionContent className="pb-6 text-[#444441] leading-relaxed font-body">{faq.a}</AccordionContent>
               </AccordionItem>
             ))}
           </Accordion>
