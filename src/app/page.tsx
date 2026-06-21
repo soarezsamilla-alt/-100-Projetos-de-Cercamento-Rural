@@ -449,12 +449,12 @@ export default function Home() {
 
       {/* UPSELL MODAL */}
       <Dialog open={isUpsellOpen} onOpenChange={setIsUpsellOpen}>
-        <DialogContent className="sm:max-w-[340px] bg-[#1a3d08] text-white border-[#CCD62D] p-0 overflow-hidden">
+        <DialogContent className="sm:max-w-[320px] bg-[#1a3d08] text-white border-[#CCD62D] p-0 overflow-hidden">
           <div className="bg-[#CCD62D] text-[#1a3d08] py-3 text-center text-xs font-bold tracking-[0.2em] uppercase">
              ★ Oferta de Upgrade Única ★
           </div>
           
-          <div className="p-8">
+          <div className="p-6">
             <div className="flex justify-between items-center mb-6">
               <div className="flex items-center gap-2 text-[#CCD62D]">
                 <Clock className="h-4 w-4 animate-pulse" />
@@ -465,7 +465,7 @@ export default function Home() {
               </Badge>
             </div>
 
-            <DialogHeader className="mb-6">
+            <DialogHeader className="mb-6 text-center">
               <DialogTitle className="text-3xl font-headline text-white leading-tight">
                 Leve o <span className="text-[#CCD62D]">Plano Pro</span> por apenas <span className="text-[#CCD62D]">R$ 19,90</span>
               </DialogTitle>
@@ -474,7 +474,7 @@ export default function Home() {
               </DialogDescription>
             </DialogHeader>
 
-            <ul className="space-y-3 mb-8">
+            <ul className="space-y-2.5 mb-8">
               {[
                 "Todos os 6 Bônus Exclusivos inclusos",
                 "Suporte VIP prioritário via WhatsApp",
