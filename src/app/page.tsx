@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -310,37 +311,39 @@ export default function Home() {
               { num: "05", title: "Guia de Piquetes", desc: "Como calcular a rotação de pasto pelo rebanho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988843477-dd6afb0b-f1b4-4349-b9d3-4de62682aadc.png" },
               { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png" }
             ].map((b, idx) => (
-              <Card 
-                key={idx} 
-                className="bg-white border-2 border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_bottom_right,rgba(192,221,151,0.2),rgba(204,214,45,0.2))_border-box] p-10 relative overflow-hidden group min-h-[420px] flex flex-col justify-between shadow-sm hover:border-primary/30 transition-all duration-300 md:rounded-2xl"
-              >
-                <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                  <div className="text-5xl font-headline">{b.num}</div>
-                </div>
-                
-                <div>
-                  <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[10px] tracking-widest uppercase mb-4 font-body">Bônus {b.num}</Badge>
-                  
-                  <div className="mb-6 animate-float">
-                    <Image 
-                      src={b.image}
-                      alt={`Mão segurando ${b.title}`}
-                      width={300}
-                      height={220}
-                      className="w-full h-auto max-w-[220px] mx-auto transition-transform group-hover:scale-105 duration-500"
-                      data-ai-hint="hand holding"
-                    />
+              <div key={idx} className="relative group">
+                <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#C0DD97] via-[#CCD62D] to-[#3B6D11] rounded-2xl opacity-20 group-hover:opacity-100 blur-sm transition duration-1000 group-hover:duration-200"></div>
+                <Card 
+                  className="relative bg-white border-none p-10 overflow-hidden min-h-[420px] flex flex-col justify-between shadow-sm transition-all duration-300 md:rounded-2xl"
+                >
+                  <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                    <div className="text-5xl font-headline">{b.num}</div>
                   </div>
+                  
+                  <div>
+                    <Badge className="bg-[#FAEEDA] text-[#854F0B] hover:bg-[#FAEEDA] font-bold text-[10px] tracking-widest uppercase mb-4 font-body">Bônus {b.num}</Badge>
+                    
+                    <div className="mb-6 animate-float">
+                      <Image 
+                        src={b.image}
+                        alt={`Mão segurando ${b.title}`}
+                        width={300}
+                        height={220}
+                        className="w-full h-auto max-w-[220px] mx-auto transition-transform group-hover:scale-105 duration-500"
+                        data-ai-hint="hand holding"
+                      />
+                    </div>
 
-                  <h3 className="text-xl font-bold mb-3 font-body">{b.title}</h3>
-                  <p className="text-sm text-[#444441] leading-relaxed mb-4 font-body">{b.desc}</p>
-                </div>
-                
-                <div className="text-xs font-semibold mt-auto border-t pt-4 font-body">
-                  <span className="text-[#444441]/50 line-through mr-2">{b.price}</span>
-                  <span className="text-[#3B6D11] uppercase tracking-widest font-bold">Grátis</span>
-                </div>
-              </Card>
+                    <h3 className="text-xl font-bold mb-3 font-body">{b.title}</h3>
+                    <p className="text-sm text-[#444441] leading-relaxed mb-4 font-body">{b.desc}</p>
+                  </div>
+                  
+                  <div className="text-xs font-semibold mt-auto border-t pt-4 font-body">
+                    <span className="text-[#444441]/50 line-through mr-2">{b.price}</span>
+                    <span className="text-[#3B6D11] uppercase tracking-widest font-bold">Grátis</span>
+                  </div>
+                </Card>
+              </div>
             ))}
           </div>
         </div>
@@ -653,7 +656,7 @@ export default function Home() {
           </div>
           <Accordion type="single" collapsible className="max-w-3xl mx-auto">
             {[
-              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos com acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
+              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos with acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
               { q: "Preciso ter experiência para usar os projetos?", a: "Não. Os projetos foram desenhados para qualquer produtor executar, independente de experiência técnica. Se você consegue ler uma planta com medidas, você consegue cercar sua terra." },
               { q: "Os projetos servem para qualquer região do Brasil?", a: "Sim. Temos projetos adaptados para Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa, considerando as variações de solo e material regional." },
               { q: "Em que formato o material é entregue?", a: "O material é entregue em PDF de alta resolução, pronto para visualizar no celular, tablet ou computador, além de ser otimizado para impressão." },
