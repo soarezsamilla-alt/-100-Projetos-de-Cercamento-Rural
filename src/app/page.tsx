@@ -17,10 +17,8 @@ import {
   Download, 
   MessageSquare, 
   Star,
-  Users,
   LayoutGrid,
   Mountain,
-  Ruler,
   DraftingCompass,
   Instagram,
   Mail,
@@ -357,16 +355,16 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* PLANO BÁSICO */}
-            <Card className="bg-white/5 border-white/10 text-white p-6 flex flex-col items-center">
+            <Card className="bg-white/5 border-white/10 text-white p-6 md:p-8 flex flex-col items-center">
               <h3 className="text-3xl font-headline mb-1 text-center">Básico</h3>
-              <p className="text-sm text-[#C0DD97]/60 mb-4 text-center font-body">Tudo que você precisa para cercar certo.</p>
-              <div className="mb-4 text-center">
+              <p className="text-sm text-[#C0DD97]/60 mb-2 md:mb-4 text-center font-body">Tudo que você precisa para cercar certo.</p>
+              <div className="mb-2 md:mb-4 text-center">
                 <span className="text-xs text-white/30 line-through block mb-0.5 font-body">De R$ 97,00 por</span>
                 <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-1">R$9,90</div>
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block font-body">Pagamento único · Acesso vitalício</span>
               </div>
               
-              <div className="mb-4 w-full animate-float">
+              <div className="mb-2 md:mb-4 w-full animate-float">
                 <Image 
                   src="https://www.image2url.com/r2/default/images/1780799719356-ddf824f5-6a51-4069-99c8-65cc23367889.png" 
                   alt="Mockup premium Básico"
@@ -377,7 +375,7 @@ export default function Home() {
                 />
               </div>
 
-              <ul className="space-y-1.5 mb-6 w-full">
+              <ul className="space-y-1 mb-4 md:mb-6 w-full">
                 {["+100 projetos completos", "Acesso imediato", "Garantia de 7 dias", "Atualizações gratuitas"].map((f, i) => (
                   <li key={i} className="flex gap-3 text-sm text-[#C0DD97]/80 italic font-body">
                     <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> {f}
@@ -394,19 +392,19 @@ export default function Home() {
             </Card>
 
             {/* PLANO PRO */}
-            <Card className="bg-[#639922]/15 border-[#CCD62D] text-white p-6 relative flex flex-col items-center">
+            <Card className="bg-[#639922]/15 border-[#CCD62D] text-white p-6 md:p-8 relative flex flex-col items-center">
               <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#CCD62D] text-[#1a3d08] px-4 py-1 text-[10px] font-bold tracking-widest uppercase rounded-md shadow-lg font-body">
                 ★ Mais Escolhido ★
               </div>
               <h3 className="text-3xl font-headline mb-1 text-center">Pro</h3>
-              <p className="text-sm text-[#C0DD97]/60 mb-4 text-center font-body">Material completo + 6 bônus exclusivos.</p>
-              <div className="mb-4 text-center font-body">
+              <p className="text-sm text-[#C0DD97]/60 mb-2 md:mb-4 text-center font-body">Material completo + 6 bônus exclusivos.</p>
+              <div className="mb-2 md:mb-4 text-center font-body">
                 <span className="text-xs text-white/30 line-through block mb-0.5">De R$ 197,00 por</span>
                 <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-1">R$27,90</div>
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Acesso vitalício + Bônus</span>
               </div>
               
-              <div className="mb-4 w-full animate-float">
+              <div className="mb-2 md:mb-4 w-full animate-float">
                 <Image 
                   src="https://www.image2url.com/r2/default/images/1780796215295-2adfc9cd-7e99-4ec4-b656-4eb675920789.png" 
                   alt="Mockup premium Pro"
@@ -417,18 +415,13 @@ export default function Home() {
                 />
               </div>
 
-              <ul className="space-y-1.5 mb-6 w-full font-body">
+              <ul className="space-y-1 mb-4 md:mb-6 w-full font-body">
                 <li className="flex gap-3 text-sm text-[#C0DD97]/80 font-bold">
                   <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> Tudo do Plano Básico
                 </li>
                 {["Tabela de Materiais", "Planilha de Custo", "Guia Cerca Elétrica", "Manual Manutenção", "Guia de Piquetes", "Checklist Execução"].map((f, i) => (
                   <li key={i} className="flex gap-3 text-sm text-[#C0DD97]/80">
                     <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> <span className="text-[#CCD62D] font-bold">BÔNUS:</span> {f}
-                  </li>
-                ))}
-                {["Atualizações gratuitas semanal", "Acesso prioritário a novos projetos", "Suporte prioritário via WhatsApp"].map((f, i) => (
-                  <li key={`extra-${i}`} className="flex gap-3 text-sm text-[#C0DD97]/80 font-medium">
-                    <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> {f}
                   </li>
                 ))}
               </ul>
@@ -488,7 +481,7 @@ export default function Home() {
             </ul>
 
             <div className="space-y-4">
-              <Button asChild className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-2xl h-14 shadow-xl border-none">
+              <Button asChild className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-2xl h-14 shadow-xl border-none animate-pulse-button">
                 <a href="https://pay.wiapy.com/CvpfzdFE54V" target="_blank" rel="noopener noreferrer">
                   Sim! Eu quero o Plano Pro <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
@@ -496,7 +489,7 @@ export default function Home() {
               
               <a 
                 href="https://pay.wiapy.com/5Y96ViYCPmn"
-                className="w-full block text-center text-xs text-[#C0DD97]/80 hover:text-white uppercase tracking-widest font-bold font-body transition-colors"
+                className="w-full block text-center text-xs text-white uppercase tracking-widest font-bold font-body transition-colors"
               >
                 Não, obrigado. Quero continuar com o Básico.
               </a>
