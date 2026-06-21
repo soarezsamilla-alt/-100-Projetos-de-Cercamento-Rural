@@ -638,7 +638,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed font-body">
-              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investment, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>
