@@ -32,6 +32,14 @@ export default function RootLayout({
           `}
         </Script>
         
+        {/* UTMify UTMs Script */}
+        <Script 
+          src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+          strategy="afterInteractive"
+          data-utmify-prevent-xcod-sck
+          data-utmify-prevent-subids
+        />
+        
         {/* Facebook Pixel */}
         <Script id="facebook-pixel" strategy="afterInteractive">
           {`
