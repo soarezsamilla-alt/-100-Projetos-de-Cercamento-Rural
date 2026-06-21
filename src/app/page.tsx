@@ -213,7 +213,7 @@ export default function Home() {
                 <h3 className="text-2xl text-[#27500A] mb-6 font-headline">Propriedade que Funciona</h3>
                 <ul className="space-y-4">
                   {[
-                    "Cada área delimitada com medida clara",
+                    "Cada área delimitada with medida clara",
                     "Material calculado — sem desperdício",
                     "Piquetes no tamanho certo para rotação",
                     "Porteiras posicionadas para manejo",
@@ -312,7 +312,7 @@ export default function Home() {
               { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png" }
             ].map((b, idx) => (
               <div key={idx} className="relative group">
-                <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#C0DD97] via-[#CCD62D] to-[#3B6D11] rounded-2xl opacity-20 group-hover:opacity-100 blur-sm transition duration-1000 group-hover:duration-200"></div>
+                <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#C0DD97] via-[#CCD62D] to-[#3B6D11] rounded-2xl opacity-75 blur-sm transition duration-1000 group-hover:duration-200"></div>
                 <Card 
                   className="relative bg-white border-none p-10 overflow-hidden min-h-[420px] flex flex-col justify-between shadow-sm transition-all duration-300 md:rounded-2xl"
                 >
@@ -656,7 +656,7 @@ export default function Home() {
           </div>
           <Accordion type="single" collapsible className="max-w-3xl mx-auto">
             {[
-              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos with acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
+              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos com acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
               { q: "Preciso ter experiência para usar os projetos?", a: "Não. Os projetos foram desenhados para qualquer produtor executar, independente de experiência técnica. Se você consegue ler uma planta com medidas, você consegue cercar sua terra." },
               { q: "Os projetos servem para qualquer região do Brasil?", a: "Sim. Temos projetos adaptados para Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa, considerando as variações de solo e material regional." },
               { q: "Em que formato o material é entregue?", a: "O material é entregue em PDF de alta resolução, pronto para visualizar no celular, tablet ou computador, além de ser otimizado para impressão." },
