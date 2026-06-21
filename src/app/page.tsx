@@ -449,7 +449,7 @@ export default function Home() {
 
       {/* UPSELL MODAL */}
       <Dialog open={isUpsellOpen} onOpenChange={setIsUpsellOpen}>
-        <DialogContent className="w-[95vw] max-w-[340px] bg-[#1a3d08] text-white border-[#CCD62D] p-0 overflow-hidden sm:max-w-[340px]">
+        <DialogContent className="w-[95vw] max-w-[400px] bg-[#1a3d08] text-white border-[#CCD62D] p-0 overflow-hidden sm:max-w-[400px]">
           <div className="bg-[#CCD62D] text-[#1a3d08] py-3 text-center text-xs font-bold tracking-[0.2em] uppercase">
              ★ Oferta de Upgrade Única ★
           </div>
