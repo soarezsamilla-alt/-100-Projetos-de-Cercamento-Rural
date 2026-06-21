@@ -332,12 +332,12 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* PLANO BÁSICO */}
-            <Card className="bg-white/5 border-white/10 text-white p-8 flex flex-col items-center">
-              <h3 className="text-3xl font-headline mb-2 text-center">Básico</h3>
-              <p className="text-sm text-[#C0DD97]/60 mb-6 text-center">Tudo que você precisa para cercar certo.</p>
-              <div className="mb-6 text-center">
-                <span className="text-xs text-white/30 line-through block mb-1">De R$ 97,00 por</span>
-                <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-2">R$9,90</div>
+            <Card className="bg-white/5 border-white/10 text-white p-6 flex flex-col items-center">
+              <h3 className="text-3xl font-headline mb-1 text-center">Básico</h3>
+              <p className="text-sm text-[#C0DD97]/60 mb-4 text-center">Tudo que você precisa para cercar certo.</p>
+              <div className="mb-4 text-center">
+                <span className="text-xs text-white/30 line-through block mb-0.5">De R$ 97,00 por</span>
+                <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-1">R$9,90</div>
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Pagamento único · Acesso vitalício</span>
               </div>
               
@@ -352,7 +352,7 @@ export default function Home() {
                 />
               </div>
 
-              <ul className="space-y-2 mb-6 w-full">
+              <ul className="space-y-1.5 mb-6 w-full">
                 {["+100 projetos completos", "Acesso imediato", "Garantia de 7 dias", "Atualizações gratuitas"].map((f, i) => (
                   <li key={i} className="flex gap-3 text-sm text-[#C0DD97]/80 italic">
                     <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> {f}
@@ -365,15 +365,15 @@ export default function Home() {
             </Card>
 
             {/* PLANO PRO */}
-            <Card className="bg-[#639922]/15 border-[#CCD62D] text-white p-8 relative flex flex-col items-center">
+            <Card className="bg-[#639922]/15 border-[#CCD62D] text-white p-6 relative flex flex-col items-center">
               <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#CCD62D] text-[#1a3d08] px-4 py-1 text-[10px] font-bold tracking-widest uppercase rounded-md shadow-lg">
                 ★ Mais Escolhido ★
               </div>
-              <h3 className="text-3xl font-headline mb-2 text-center">Pro</h3>
-              <p className="text-sm text-[#C0DD97]/60 mb-6 text-center">Material completo + 6 bônus exclusivos.</p>
-              <div className="mb-6 text-center">
-                <span className="text-xs text-white/30 line-through block mb-1">De R$ 197,00 por</span>
-                <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-2">R$27,90</div>
+              <h3 className="text-3xl font-headline mb-1 text-center">Pro</h3>
+              <p className="text-sm text-[#C0DD97]/60 mb-4 text-center">Material completo + 6 bônus exclusivos.</p>
+              <div className="mb-4 text-center">
+                <span className="text-xs text-white/30 line-through block mb-0.5">De R$ 197,00 por</span>
+                <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-1">R$27,90</div>
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Acesso vitalício + Bônus</span>
               </div>
               
@@ -388,7 +388,7 @@ export default function Home() {
                 />
               </div>
 
-              <ul className="space-y-2 mb-6 w-full">
+              <ul className="space-y-1.5 mb-6 w-full">
                 <li className="flex gap-3 text-sm text-[#C0DD97]/80 font-bold">
                   <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> Tudo do Plano Básico
                 </li>
@@ -403,8 +403,10 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Button className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-xl h-14 shadow-lg animate-pulse-button">
-                Quero o Plano Pro
+              <Button asChild className="w-full bg-[#CCD62D] text-[#1a3d08] hover:bg-[#b8c028] font-headline text-xl h-14 shadow-lg animate-pulse-button">
+                <a href="https://pay.wiapy.com/v-aRN4q-Y9D" target="_blank" rel="noopener noreferrer">
+                  Quero o Plano Pro
+                </a>
               </Button>
               <p className="mt-4 text-xs text-[#CCD62D] font-bold animate-pulse text-center uppercase tracking-tighter">
                 Você NÃO vai encontrar esse preço depois.
@@ -554,7 +556,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed">
-              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investmento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>
