@@ -27,6 +27,7 @@ import {
 } from "lucide-react";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
+import { PurchaseNotification } from "@/components/PurchaseNotification";
 import Autoplay from "embla-carousel-autoplay";
 import Image from "next/image";
 
@@ -489,7 +490,7 @@ export default function Home() {
               
               <a 
                 href="https://pay.wiapy.com/5Y96ViYCPmn"
-                className="w-full block text-center text-[10px] text-[#C0DD97]/50 hover:text-white uppercase tracking-widest font-bold font-body transition-colors"
+                className="w-full block text-center text-[10px] text-white/80 hover:text-white uppercase tracking-widest font-bold font-body transition-colors"
               >
                 Não, obrigado. Quero continuar com o Básico.
               </a>
@@ -666,6 +667,9 @@ export default function Home() {
           </Accordion>
         </div>
       </section>
+
+      {/* NOTIFICAÇÃO DE COMPRA */}
+      <PurchaseNotification />
     </div>
   );
 }
