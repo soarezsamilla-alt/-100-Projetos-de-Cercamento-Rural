@@ -496,7 +496,7 @@ export default function Home() {
               
               <a 
                 href="https://pay.wiapy.com/5Y96ViYCPmn"
-                className="w-full block text-center text-[10px] text-[#C0DD97]/50 hover:text-white uppercase tracking-widest font-bold font-body transition-colors"
+                className="w-full block text-center text-xs text-[#C0DD97]/80 hover:text-white uppercase tracking-widest font-bold font-body transition-colors"
               >
                 Não, obrigado. Quero continuar com o Básico.
               </a>
