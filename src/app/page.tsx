@@ -147,12 +147,12 @@ export default function Home() {
           <Carousel 
             plugins={[Autoplay({ delay: 3000, stopOnInteraction: false })]}
             opts={{ loop: true }}
-            className="max-w-[1600px] mx-auto px-4 md:px-12 relative group"
+            className="max-w-[1800px] mx-auto px-4 md:px-12 relative group"
           >
             <CarouselContent>
               {sampleImages.map((src, idx) => (
                 <CarouselItem key={idx}>
-                  <div className="relative w-full h-[400px] md:h-[800px] flex items-center justify-center">
+                  <div className="relative w-full h-[500px] md:h-[1000px] flex items-center justify-center">
                     <Image 
                       src={src} 
                       alt={`Amostra do projeto de cercamento ${idx + 1}`}
@@ -171,7 +171,7 @@ export default function Home() {
           
           <div className="mt-16 p-6 bg-[#EAF3DE] border border-[#C0DD97] rounded-xl max-w-2xl mx-auto">
             <p className="text-[#27500A] text-sm font-body">
-              <strong>Observação importante:</strong> Todos os +100 projetos seguem este padrão editorial premium with medidas em metros e especificação completa de material.
+              <strong>Observação importante:</strong> Todos os +100 projetos seguem este padrão editorial premium com medidas em metros e especificação completa de material.
             </p>
           </div>
         </div>
@@ -237,7 +237,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <span className="text-xs font-bold tracking-[0.2em] text-[#CCD62D] uppercase block mb-4">Números que provam</span>
             <h2 className="text-3xl md:text-5xl text-white mb-4">Projetos Altamente Dimensionados, Não Ideias Vagas</h2>
-            <p className="text-[#C0DD97]/70 text-lg max-w-2xl mx-auto font-body">Cada projeto foi desenhado with medidas reais em metros.</p>
+            <p className="text-[#C0DD97]/70 text-lg max-w-2xl mx-auto font-body">Cada projeto foi desenhado com medidas reais em metros.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-1 bg-white/10 rounded-2xl overflow-hidden">
             {[
@@ -638,7 +638,7 @@ export default function Home() {
             </div>
             <h3 className="text-3xl font-headline mb-4">Garantia Incondicional</h3>
             <p className="text-[#444441] leading-relaxed font-body">
-              Se em até 7 dias você achar que não vale o investment, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
+              Se em até 7 dias você achar que não vale o investimento, devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas. Sem burocracia. O risco é todo nosso.
             </p>
           </Card>
         </div>
@@ -653,7 +653,7 @@ export default function Home() {
           </div>
           <Accordion type="single" collapsible className="max-w-3xl mx-auto">
             {[
-              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos with acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
+              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos com acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
               { q: "Preciso ter experiência para usar os projetos?", a: "Não. Os projetos foram desenhados para qualquer produtor executar, independente de experiência técnica. Se você consegue ler uma planta com medidas, você consegue cercar sua terra." },
               { q: "Os projetos servem para qualquer região do Brasil?", a: "Sim. Temos projetos adaptados para Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa, considerando as variações de solo e material regional." },
               { q: "Em que formato o material é entregue?", a: "O material é entregue em PDF de alta resolução, pronto para visualizar no celular, tablet ou computador, além de ser otimizado para impressão." },
