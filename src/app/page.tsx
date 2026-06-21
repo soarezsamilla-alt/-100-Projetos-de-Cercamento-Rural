@@ -166,8 +166,8 @@ export default function Home() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="flex left-2 md:left-4 h-8 w-8 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
-            <CarouselNext className="flex right-2 md:right-4 h-8 w-8 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
+            <CarouselPrevious className="flex left-2 md:left-10 h-8 w-8 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
+            <CarouselNext className="flex right-2 md:right-10 h-8 w-8 bg-white/95 border-2 border-[#C0DD97] text-[#1a3d08] hover:bg-white hover:text-[#3B6D11] shadow-2xl transition-all z-20" />
           </Carousel>
           
           <div className="mt-16 p-6 bg-[#EAF3DE] border border-[#C0DD97] rounded-xl max-w-2xl mx-auto">
@@ -268,12 +268,13 @@ export default function Home() {
             <h2 className="text-3xl md:text-5xl text-[#1a1a18] mb-4">+100 Projetos Organizados Para Você Encontrar o Seu</h2>
             <p className="text-[#444441] text-lg max-w-2xl mx-auto font-body">Seja qual for o seu tamanho de terra, tem projeto para você.</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
             {[
               { icon: <LayoutGrid />, num: "40", title: "Por Tamanho de Terreno", desc: "Projetos para 0,5ha, 1ha, 2ha, 3ha, 5ha e 10ha." },
               { icon: <Beef />, num: "30", title: "Por Tipo de Criação", desc: "Bovinos, ovinos, caprinos, suínos e aves." },
               { icon: <Mountain />, num: "20", title: "Por Bioma Brasileiro", desc: "Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa." },
-              { icon: <Zap />, num: "10", title: "Projetos Especiais", desc: "Cerca elétrica, agrofloresta e rotação intensiva." }
+              { icon: <Zap />, num: "10", title: "Projetos Especiais", desc: "Cerca elétrica, agrofloresta e rotação intensiva." },
+              { icon: <Star />, num: "06", title: "Bônus Exclusivos", desc: "Tabelas, planilhas e guias de execução inclusos." }
             ].map((c, idx) => (
               <Card key={idx} className="bg-white border-[#D3D1C7] p-8">
                 <div className="flex gap-6 items-start">
@@ -312,7 +313,7 @@ export default function Home() {
               { num: "06", title: "Checklist de Execução", desc: "Passo a passo prático para o dia do trabalho.", price: "R$ 37,90", image: "https://www.image2url.com/r2/default/images/1781988907216-90882069-d1e4-4640-a0f5-67f47b446a49.png" }
             ].map((b, idx) => (
               <div key={idx} className="relative group">
-                <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#C0DD97] via-[#CCD62D] to-[#3B6D11] rounded-2xl opacity-75 blur-sm transition duration-1000 group-hover:duration-200"></div>
+                <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#C0DD97] via-[#CCD62D] to-[#3B6D11] rounded-2xl opacity-100 blur-sm"></div>
                 <Card 
                   className="relative bg-white border-none p-10 overflow-hidden min-h-[420px] flex flex-col justify-between shadow-sm transition-all duration-300 md:rounded-2xl"
                 >
@@ -493,7 +494,7 @@ export default function Home() {
               
               <a 
                 href="https://pay.wiapy.com/5Y96ViYCPmn"
-                className="w-full block text-center text-[10px] text-white/80 hover:text-white uppercase tracking-widest font-bold font-body transition-colors"
+                className="w-full block text-center text-[10px] text-white hover:text-white uppercase tracking-widest font-bold font-body transition-colors"
               >
                 Não, obrigado. Quero continuar com o Básico.
               </a>
@@ -516,7 +517,7 @@ export default function Home() {
           </p>
 
           <div className="max-w-md mx-auto relative group">
-            <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] rounded-3xl opacity-75 blur-sm group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+            <div className="absolute -inset-0.5 bg-gradient-to-tr from-[#833ab4] via-[#fd1d1d] to-[#fcb045] rounded-3xl opacity-100 blur-sm"></div>
             
             <Card className="relative bg-[#151814] border-none rounded-3xl overflow-hidden text-white p-6">
               <div className="flex flex-col items-center mb-4">
