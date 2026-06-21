@@ -332,16 +332,16 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* PLANO BÁSICO */}
-            <Card className="bg-white/5 border-white/10 text-white p-10 flex flex-col items-center">
+            <Card className="bg-white/5 border-white/10 text-white p-8 flex flex-col items-center">
               <h3 className="text-3xl font-headline mb-2 text-center">Básico</h3>
-              <p className="text-sm text-[#C0DD97]/60 mb-10 text-center">Tudo que você precisa para cercar certo.</p>
-              <div className="mb-10 text-center">
+              <p className="text-sm text-[#C0DD97]/60 mb-6 text-center">Tudo que você precisa para cercar certo.</p>
+              <div className="mb-6 text-center">
                 <span className="text-xs text-white/30 line-through block mb-1">De R$ 97,00 por</span>
                 <div className="text-6xl font-headline text-[#CCD62D] leading-none mb-2">R$9,90</div>
                 <span className="text-xs text-[#C0DD97]/50 uppercase tracking-widest block">Pagamento único · Acesso vitalício</span>
               </div>
               
-              <div className="mb-8 w-full animate-float">
+              <div className="mb-4 w-full animate-float">
                 <Image 
                   src="https://www.image2url.com/r2/default/images/1780799719356-ddf824f5-6a51-4069-99c8-65cc23367889.png" 
                   alt="Mockup premium Básico"
@@ -352,7 +352,7 @@ export default function Home() {
                 />
               </div>
 
-              <ul className="space-y-4 mb-10 w-full">
+              <ul className="space-y-2 mb-6 w-full">
                 {["+100 projetos completos", "Acesso imediato", "Garantia de 7 dias", "Atualizações gratuitas"].map((f, i) => (
                   <li key={i} className="flex gap-3 text-sm text-[#C0DD97]/80 italic">
                     <Check className="h-4 w-4 text-[#CCD62D] shrink-0" /> {f}
@@ -569,7 +569,7 @@ export default function Home() {
           </div>
           <Accordion type="single" collapsible className="max-w-3xl mx-auto">
             {[
-              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos com acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
+              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos with acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
               { q: "Preciso ter experiência para usar os projetos?", a: "Não. Os projetos foram desenhados para qualquer produtor executar, independente de experiência técnica. Se você consegue ler uma planta com medidas, você consegue cercar sua terra." },
               { q: "Os projetos servem para qualquer região do Brasil?", a: "Sim. Temos projetos adaptados para Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa, considerando as variações de solo e material regional." },
               { q: "Em que formato o material é entregue?", a: "O material é entregue em PDF de alta resolução, pronto para visualizar no celular, tablet ou computador, além de ser otimizado para impressão." },
