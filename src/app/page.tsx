@@ -148,12 +148,12 @@ export default function Home() {
           <Carousel 
             plugins={[Autoplay({ delay: 3000, stopOnInteraction: false })]}
             opts={{ loop: true }}
-            className="max-w-[2000px] mx-auto px-4 md:px-12 relative group"
+            className="max-w-[2400px] mx-auto px-4 md:px-12 relative group"
           >
             <CarouselContent>
               {sampleImages.map((src, idx) => (
                 <CarouselItem key={idx}>
-                  <div className="relative w-full h-[500px] md:h-[1200px] flex items-center justify-center">
+                  <div className="relative w-full h-[600px] md:h-[1500px] flex items-center justify-center">
                     <Image 
                       src={src} 
                       alt={`Amostra do projeto de cercamento ${idx + 1}`}
@@ -274,7 +274,7 @@ export default function Home() {
               { icon: <Beef />, num: "30", title: "Por Tipo de Criação", desc: "Bovinos, ovinos, caprinos, suínos e aves." },
               { icon: <Mountain />, num: "20", title: "Por Bioma Brasileiro", desc: "Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa." },
               { icon: <Zap />, num: "10", title: "Projetos Especiais", desc: "Cerca elétrica, agrofloresta e rotação intensiva." },
-              { icon: <Star />, num: "06", title: "Bônus Exclusivos", desc: "Tabelas, planilhas e guias de execução inclusos." }
+              { icon: <Star />, num: "06", title: "Bônus Exclusivos", desc: "Receba todos os 6 guias e planilhas estratégicas." }
             ].map((c, idx) => (
               <Card key={idx} className="bg-white border-[#D3D1C7] p-8">
                 <div className="flex gap-6 items-start">
