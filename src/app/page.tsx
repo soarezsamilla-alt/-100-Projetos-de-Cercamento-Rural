@@ -148,12 +148,12 @@ export default function Home() {
           <Carousel 
             plugins={[Autoplay({ delay: 3000, stopOnInteraction: false })]}
             opts={{ loop: true }}
-            className="max-w-[1800px] mx-auto px-4 md:px-12 relative group"
+            className="max-w-[2000px] mx-auto px-4 md:px-12 relative group"
           >
             <CarouselContent>
               {sampleImages.map((src, idx) => (
                 <CarouselItem key={idx}>
-                  <div className="relative w-full h-[500px] md:h-[1000px] flex items-center justify-center">
+                  <div className="relative w-full h-[500px] md:h-[1200px] flex items-center justify-center">
                     <Image 
                       src={src} 
                       alt={`Amostra do projeto de cercamento ${idx + 1}`}
@@ -657,7 +657,7 @@ export default function Home() {
           </div>
           <Accordion type="single" collapsible className="max-w-3xl mx-auto">
             {[
-              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos com acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
+              { q: "Qual a diferença entre o Básico e o Pro?", a: "O Básico inclui os +100 projetos de cercamento completos with acesso vitalício. O Pro inclui tudo do Básico mais 6 bônus estratégicos como Tabela de Materiais, Planilha de Custo, Guia de Cerca Elétrica e suporte prioritário via WhatsApp." },
               { q: "Preciso ter experiência para usar os projetos?", a: "Não. Os projetos foram desenhados para qualquer produtor executar, independente de experiência técnica. Se você consegue ler uma planta com medidas, você consegue cercar sua terra." },
               { q: "Os projetos servem para qualquer região do Brasil?", a: "Sim. Temos projetos adaptados para Cerrado, Mata Atlântica, Caatinga, Amazônia e Pampa, considerando as variações de solo e material regional." },
               { q: "Em que formato o material é entregue?", a: "O material é entregue em PDF de alta resolução, pronto para visualizar no celular, tablet ou computador, além de ser otimizado para impressão." },
